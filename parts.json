@@ -1,0 +1,3448 @@
+[
+  {
+    "name": "BlueShift_Main.zip",
+    "bytes": 324772719,
+    "parts": [
+      {
+        "name": "BlueShift_Main.zip.001",
+        "bytes": 16777216,
+        "sha256": "bc4fd4fe9260fa5e9084f54c82ed1f828fd31aad0dc496d0d7de41cb632938a3"
+      },
+      {
+        "name": "BlueShift_Main.zip.002",
+        "bytes": 16777216,
+        "sha256": "6e5d705c83e195580df443d1513de7a496b80520aeb42b4fb20291e5114fce9b"
+      },
+      {
+        "name": "BlueShift_Main.zip.003",
+        "bytes": 16777216,
+        "sha256": "e9a2fa079c7d5132d6326fe211ce5b40ec754293137790c269d3b720a874e1b2"
+      },
+      {
+        "name": "BlueShift_Main.zip.004",
+        "bytes": 16777216,
+        "sha256": "5ceba915d351ff49d6c60af473941ccb8381edb0835a7abfb1bae516f8ab7778"
+      },
+      {
+        "name": "BlueShift_Main.zip.005",
+        "bytes": 16777216,
+        "sha256": "6ff57d56ac2ee721aac489c263ccbc35c2c603c73fcceab515768f6c5280645c"
+      },
+      {
+        "name": "BlueShift_Main.zip.006",
+        "bytes": 16777216,
+        "sha256": "5170cb65f3a0905f1db5fc3b154cc40af35be3e64a9ecc392911847b7824b250"
+      },
+      {
+        "name": "BlueShift_Main.zip.007",
+        "bytes": 16777216,
+        "sha256": "8dcc9e90bc3a149c7131ae5d394b72784f2ba76f0e2cd5f9341c7ecd1df886bf"
+      },
+      {
+        "name": "BlueShift_Main.zip.008",
+        "bytes": 16777216,
+        "sha256": "063520e688768906bc5288c1ad7b51278c9c8db2966a24c842616bf36e8a21df"
+      },
+      {
+        "name": "BlueShift_Main.zip.009",
+        "bytes": 16777216,
+        "sha256": "3e74c93ad766c6697d6fe8c966585ba395edcfd68b6f15c22cce37e7ef4891fb"
+      },
+      {
+        "name": "BlueShift_Main.zip.010",
+        "bytes": 16777216,
+        "sha256": "459b1711c5f8ac2f8e4a2ec07cd895bac6b33945744922c7a7dcdaeae738babb"
+      },
+      {
+        "name": "BlueShift_Main.zip.011",
+        "bytes": 16777216,
+        "sha256": "fd55a1364d4856874f063a512b61a9fda5c6a908b8fdd0f4ec82a21b0d51b715"
+      },
+      {
+        "name": "BlueShift_Main.zip.012",
+        "bytes": 16777216,
+        "sha256": "bbdaafac83de771db39f8fbb5ce7754ae160d170eb8aeb994bd63c459489f791"
+      },
+      {
+        "name": "BlueShift_Main.zip.013",
+        "bytes": 16777216,
+        "sha256": "998fe719a9463cf477beed87ee323cedd3b08db2c43225dea14f9d3c26bb6a4e"
+      },
+      {
+        "name": "BlueShift_Main.zip.014",
+        "bytes": 16777216,
+        "sha256": "ea9ed16f69fbfb2d7a1789229c815a1a17b5bc00c2c11e24bce13d7c0dea945f"
+      },
+      {
+        "name": "BlueShift_Main.zip.015",
+        "bytes": 16777216,
+        "sha256": "91cad408d7019769ef860c053a9f6c2ff456ac53dbfc54046072add8b6775d64"
+      },
+      {
+        "name": "BlueShift_Main.zip.016",
+        "bytes": 16777216,
+        "sha256": "9dc101d3b3b322cb24c26d1270afab19fb4feff38d460976ad6a7a5d1efb75e3"
+      },
+      {
+        "name": "BlueShift_Main.zip.017",
+        "bytes": 16777216,
+        "sha256": "f0fe0d4d257c33f1855552b5020e321c27bb3f95292faf7b05393394976af719"
+      },
+      {
+        "name": "BlueShift_Main.zip.018",
+        "bytes": 16777216,
+        "sha256": "9d6f2c0270d5db19ac92dcdf46bccab0311d5b556aeb1951f7c0c0ca680bb0f9"
+      },
+      {
+        "name": "BlueShift_Main.zip.019",
+        "bytes": 16777216,
+        "sha256": "d327798d047237bdbadea3d1ba574551aa4429a818a69e4690c4e3ff93cd7e46"
+      },
+      {
+        "name": "BlueShift_Main.zip.020",
+        "bytes": 6005615,
+        "sha256": "5a579f8a1af9dc282ffcada043a8688a5b0333dabc8d6482d96bdc444b8d83b6"
+      }
+    ],
+    "sha256": "f8ae936c686e297d83a5ff2bf39abb1e525805d3cbdcfae82f653dc86a94c306",
+    "files": 77
+  },
+  {
+    "name": "BlueShift_SH010.zip",
+    "bytes": 1759549387,
+    "parts": [
+      {
+        "name": "BlueShift_SH010.zip.001",
+        "bytes": 16777216,
+        "sha256": "6e61c5e12b682040c3767f3acce677a6e4fca9a64843fa8be2b14550a9ec3b09"
+      },
+      {
+        "name": "BlueShift_SH010.zip.002",
+        "bytes": 16777216,
+        "sha256": "bf73b63c638006013da37e65b90d4bef61502954c383d1501d070f171def1070"
+      },
+      {
+        "name": "BlueShift_SH010.zip.003",
+        "bytes": 16777216,
+        "sha256": "b0a6ab44355fc9aec082765bca536a6f6a02beac8db722766d3b7e02f6dbf8d3"
+      },
+      {
+        "name": "BlueShift_SH010.zip.004",
+        "bytes": 16777216,
+        "sha256": "20f4a7357c14ad35fa7d433677bb64e1e3878e933b318a5648b4d2842d213c65"
+      },
+      {
+        "name": "BlueShift_SH010.zip.005",
+        "bytes": 16777216,
+        "sha256": "c636d47399934fb675e4eef1483560f2389e91a768ec09f820870c1e1d0044fd"
+      },
+      {
+        "name": "BlueShift_SH010.zip.006",
+        "bytes": 16777216,
+        "sha256": "047422ee44c362f627504b0d00f9ab2beb93fca8b3685b39719453470466a58f"
+      },
+      {
+        "name": "BlueShift_SH010.zip.007",
+        "bytes": 16777216,
+        "sha256": "6d4ee2039109abb5663139fd0879e3438da292baa39c68e2def4a68acadb6a2a"
+      },
+      {
+        "name": "BlueShift_SH010.zip.008",
+        "bytes": 16777216,
+        "sha256": "b8ee189f8d4aae7d62469fe1304bae50260500967cb44f86f54a7fe84636fca2"
+      },
+      {
+        "name": "BlueShift_SH010.zip.009",
+        "bytes": 16777216,
+        "sha256": "a4eff3996da7607b7620510a1043a02f241e3f0c1ec328c0526b36e93ff4be58"
+      },
+      {
+        "name": "BlueShift_SH010.zip.010",
+        "bytes": 16777216,
+        "sha256": "d23239cfe8aac6d2d6a8864fcc433a6f021023ca09604b1c681795cf65cdf8d1"
+      },
+      {
+        "name": "BlueShift_SH010.zip.011",
+        "bytes": 16777216,
+        "sha256": "1ec241c9af8abb2e98924efe2cb7455f2a0a7c6e19a7db6b09e309361c5befa6"
+      },
+      {
+        "name": "BlueShift_SH010.zip.012",
+        "bytes": 16777216,
+        "sha256": "2f5abb594b5f5c085b9e30d57f6c03a4debc034be0f0fa21bad2b0dd6c933cac"
+      },
+      {
+        "name": "BlueShift_SH010.zip.013",
+        "bytes": 16777216,
+        "sha256": "2d52cc59e82a45a0737256a74d0f2e53cc5d9de64ee461a6c78d88226fbc89df"
+      },
+      {
+        "name": "BlueShift_SH010.zip.014",
+        "bytes": 16777216,
+        "sha256": "d0bcdeb9e4c36ab6a4cdc7b86130214203ffc565712688bdc507064d21185d5f"
+      },
+      {
+        "name": "BlueShift_SH010.zip.015",
+        "bytes": 16777216,
+        "sha256": "1a79dcb9679a443caf35a4a0b56656d7c96458cb478c966f51007d86d40b8a9b"
+      },
+      {
+        "name": "BlueShift_SH010.zip.016",
+        "bytes": 16777216,
+        "sha256": "fd6ed683ed503b831f378447166453cbe8b7f6e994858003934039b2a8af776f"
+      },
+      {
+        "name": "BlueShift_SH010.zip.017",
+        "bytes": 16777216,
+        "sha256": "4064d8d34939a6224ac0f3c1a314661982acad55895f91fe9072342dc3bc252c"
+      },
+      {
+        "name": "BlueShift_SH010.zip.018",
+        "bytes": 16777216,
+        "sha256": "00b771a686764d8d8d548cfc9a553c6779f4744a2ad16eb90ea38eea035a7bfd"
+      },
+      {
+        "name": "BlueShift_SH010.zip.019",
+        "bytes": 16777216,
+        "sha256": "c0745768b29823647bbffc2071765f3af74ffe720ef46af55d2f46cca2908751"
+      },
+      {
+        "name": "BlueShift_SH010.zip.020",
+        "bytes": 16777216,
+        "sha256": "9e9163cac6884dca256249bfe433c88fdf1588de55a75182b545c58804df9aa4"
+      },
+      {
+        "name": "BlueShift_SH010.zip.021",
+        "bytes": 16777216,
+        "sha256": "4c510e4aa2e8f8c38d008941e2e857c460fde0b976d7814ff85c9a76c3ae3693"
+      },
+      {
+        "name": "BlueShift_SH010.zip.022",
+        "bytes": 16777216,
+        "sha256": "75aef2f4ce7ae65eb81343d0ae9406d31a1145d5f2e608e00cf78602486d1465"
+      },
+      {
+        "name": "BlueShift_SH010.zip.023",
+        "bytes": 16777216,
+        "sha256": "9a022c82b2fa0b04d3c5debdb3a7552dbb5719950c20603125c6d3638e2d18c3"
+      },
+      {
+        "name": "BlueShift_SH010.zip.024",
+        "bytes": 16777216,
+        "sha256": "71056f71908f425b7e53aa2f360ec660744889efd07948949798b17587ad2cbb"
+      },
+      {
+        "name": "BlueShift_SH010.zip.025",
+        "bytes": 16777216,
+        "sha256": "8c86df642c00552bfa5c3628cccd06f5cfebdfa99b77293f2b59ce446183f185"
+      },
+      {
+        "name": "BlueShift_SH010.zip.026",
+        "bytes": 16777216,
+        "sha256": "158eeb8adf21bcf8cd106675cc7ff6a5c4c5f94c1070d2f8552cdfd29df2e48c"
+      },
+      {
+        "name": "BlueShift_SH010.zip.027",
+        "bytes": 16777216,
+        "sha256": "4ac26407c1aaef801ed53f0972e48480e3d10a4fc6a7981fe5e1668e102a282e"
+      },
+      {
+        "name": "BlueShift_SH010.zip.028",
+        "bytes": 16777216,
+        "sha256": "18e8fc70275e2e81beee93820007774cc0804e77abec8e93a88626aa36e91c0a"
+      },
+      {
+        "name": "BlueShift_SH010.zip.029",
+        "bytes": 16777216,
+        "sha256": "47dd90c8433255829e3e4e50341644f34808b051ef66d296501ea16740a77811"
+      },
+      {
+        "name": "BlueShift_SH010.zip.030",
+        "bytes": 16777216,
+        "sha256": "6685d19fceef3989d5bbfee3040877705f9aab9d18e8ebbb201287f4cf621d4f"
+      },
+      {
+        "name": "BlueShift_SH010.zip.031",
+        "bytes": 16777216,
+        "sha256": "de0fe1f6b0fc031b9ed501d0ba38369f027f9436793455b7e416ece625ecfdde"
+      },
+      {
+        "name": "BlueShift_SH010.zip.032",
+        "bytes": 16777216,
+        "sha256": "2bdfc55b628f047f79eb29c6cda099971eb2e8c121bb7d91a90baf75c0cbcbbf"
+      },
+      {
+        "name": "BlueShift_SH010.zip.033",
+        "bytes": 16777216,
+        "sha256": "7390f704faf53393ed94525841071ba04a31b869faa2395e61f5f3debfac95b9"
+      },
+      {
+        "name": "BlueShift_SH010.zip.034",
+        "bytes": 16777216,
+        "sha256": "426717115770ffeafee9402a7efa7d8ca8ea93f0560a4c535486295e488ddcbb"
+      },
+      {
+        "name": "BlueShift_SH010.zip.035",
+        "bytes": 16777216,
+        "sha256": "19e0f0c02c9ab1e81baebdd786d2c952e9186aac88f0ad4754ee254414e56ed9"
+      },
+      {
+        "name": "BlueShift_SH010.zip.036",
+        "bytes": 16777216,
+        "sha256": "414244eae731f1a6139e7f87fab43df35eea8c37cc4d6e3f6b2d877d27ed64fe"
+      },
+      {
+        "name": "BlueShift_SH010.zip.037",
+        "bytes": 16777216,
+        "sha256": "9f00c74138ab8b574649721c59a7e56ec5f6f9cf5f5d82b6e964e47157a216fc"
+      },
+      {
+        "name": "BlueShift_SH010.zip.038",
+        "bytes": 16777216,
+        "sha256": "6a1273242aafcd392de10b9b87c2d03ce2568835568a5cb55cf8f09221d5d447"
+      },
+      {
+        "name": "BlueShift_SH010.zip.039",
+        "bytes": 16777216,
+        "sha256": "04a47582b80b84514c9db31ecd91686cf9194d60871596d0b9961d7a008e824d"
+      },
+      {
+        "name": "BlueShift_SH010.zip.040",
+        "bytes": 16777216,
+        "sha256": "7dcb56520170b3e1e8f841606eb904617a2cf276a4ea5ce5ee49242ad9625f91"
+      },
+      {
+        "name": "BlueShift_SH010.zip.041",
+        "bytes": 16777216,
+        "sha256": "32a2c49f680fbc9b6904e3b06840ce032171e33d062694f092513e365c69a62a"
+      },
+      {
+        "name": "BlueShift_SH010.zip.042",
+        "bytes": 16777216,
+        "sha256": "2b715914c4d963588e8208a89ddaa11a5e5b68e579667b076e85e0c86d95103d"
+      },
+      {
+        "name": "BlueShift_SH010.zip.043",
+        "bytes": 16777216,
+        "sha256": "a5adcf8dd817e84af305ecf3cb5f7220fe9b0e6c2730c996616a061c9a9651a6"
+      },
+      {
+        "name": "BlueShift_SH010.zip.044",
+        "bytes": 16777216,
+        "sha256": "eeed381bd4aa0070df203494e85095c93549c063dd91c891d0e2ee4d1b603e39"
+      },
+      {
+        "name": "BlueShift_SH010.zip.045",
+        "bytes": 16777216,
+        "sha256": "78305a3b67d8dfb01f491e18a902664873da87a993bfce1a378b7812d8d3a56c"
+      },
+      {
+        "name": "BlueShift_SH010.zip.046",
+        "bytes": 16777216,
+        "sha256": "7f667bedd519fee1b961bf2429362d89c1f9373d1acdc0bf570cc478e87e69ef"
+      },
+      {
+        "name": "BlueShift_SH010.zip.047",
+        "bytes": 16777216,
+        "sha256": "24e9b27d274ca2c28f0157dfa840a6c67bc501a47c414b8fe626b394232da77e"
+      },
+      {
+        "name": "BlueShift_SH010.zip.048",
+        "bytes": 16777216,
+        "sha256": "bd513eabfa7ffcf47220b118c45639cd3f16bf153002f84d0e7d4a831b83c9ad"
+      },
+      {
+        "name": "BlueShift_SH010.zip.049",
+        "bytes": 16777216,
+        "sha256": "2b28688277ee6916deb9db9f95b8f23c13be4ba14531398e0a9f6e362151ed7f"
+      },
+      {
+        "name": "BlueShift_SH010.zip.050",
+        "bytes": 16777216,
+        "sha256": "913c5b3798c9c14b5d7ea6a53357c5db4d50cef961a8ba3ae6fd2fb45c970c40"
+      },
+      {
+        "name": "BlueShift_SH010.zip.051",
+        "bytes": 16777216,
+        "sha256": "a346630b3b267a4690e4239f69f9edd8817306e25c7476876660afbd5440fe4a"
+      },
+      {
+        "name": "BlueShift_SH010.zip.052",
+        "bytes": 16777216,
+        "sha256": "2f2ef7ff863f6474cd47a841f7ac1d1c48db66c30bd578b7c3dd82e913ff8b25"
+      },
+      {
+        "name": "BlueShift_SH010.zip.053",
+        "bytes": 16777216,
+        "sha256": "32b5714e255db0d6bfda71b4a9edb970307573efebc8b73115fcc33bb238c01a"
+      },
+      {
+        "name": "BlueShift_SH010.zip.054",
+        "bytes": 16777216,
+        "sha256": "9a62eaf1f228a8fea98f90e1ab3f8967818888ee5c7f6877dab32dd7d49f2fc9"
+      },
+      {
+        "name": "BlueShift_SH010.zip.055",
+        "bytes": 16777216,
+        "sha256": "c9dc749799ec0d74ca220c35dc3f67233739f45a2fa357d7d384b6f752298ef7"
+      },
+      {
+        "name": "BlueShift_SH010.zip.056",
+        "bytes": 16777216,
+        "sha256": "48a031be2b1455df228a1e07ee81ab89f48cb3f9cb36fdca817d4a32ac70533e"
+      },
+      {
+        "name": "BlueShift_SH010.zip.057",
+        "bytes": 16777216,
+        "sha256": "b8e4da4d8dc0b28fba48987d596144d366c9c6f9ea292a2a18f13e9ee56e7f31"
+      },
+      {
+        "name": "BlueShift_SH010.zip.058",
+        "bytes": 16777216,
+        "sha256": "19c63ddcb906bf47d272a034cfe2a9795a78a62644f8df73227044ee109dc5ad"
+      },
+      {
+        "name": "BlueShift_SH010.zip.059",
+        "bytes": 16777216,
+        "sha256": "0a95ac517ebcb68a0a587b047456de98255853b3f960601bbbb0db16adbb1c53"
+      },
+      {
+        "name": "BlueShift_SH010.zip.060",
+        "bytes": 16777216,
+        "sha256": "4339ea460ac8a95b31a162162493ea42f4a80e80127325c98f0993d954bb184d"
+      },
+      {
+        "name": "BlueShift_SH010.zip.061",
+        "bytes": 16777216,
+        "sha256": "a80811059f013520a354decb656d0bf4f5c044b220fa206127af21a88d46568c"
+      },
+      {
+        "name": "BlueShift_SH010.zip.062",
+        "bytes": 16777216,
+        "sha256": "78983a54842fa292dbf4afb4d8006da579aa534615a365c433494e9655718f7e"
+      },
+      {
+        "name": "BlueShift_SH010.zip.063",
+        "bytes": 16777216,
+        "sha256": "8a8acc927bb5c00498485158f1fef83e589fb6055dfb0390458f5312f793080d"
+      },
+      {
+        "name": "BlueShift_SH010.zip.064",
+        "bytes": 16777216,
+        "sha256": "f61b1d386a53c04c4c31707f642835f646e52d47715933c8bb788a9b2a5aee68"
+      },
+      {
+        "name": "BlueShift_SH010.zip.065",
+        "bytes": 16777216,
+        "sha256": "cfd9cbd8198a40362c30c292077b2d8911e1b3d89cba5892f42e1a89f59f6453"
+      },
+      {
+        "name": "BlueShift_SH010.zip.066",
+        "bytes": 16777216,
+        "sha256": "95755b5606584dde1df444d8d26278039dfbb321ce0b3b0b7d4f422bc6e16348"
+      },
+      {
+        "name": "BlueShift_SH010.zip.067",
+        "bytes": 16777216,
+        "sha256": "d3a258b79cf3df165d6919d0a0307b04bd755edf37d063a5be4eb6fd30a96893"
+      },
+      {
+        "name": "BlueShift_SH010.zip.068",
+        "bytes": 16777216,
+        "sha256": "7d74a07769fc6def1a71fd908d0635f42c1e24bd08eeca7bb5d5d0812882bb6d"
+      },
+      {
+        "name": "BlueShift_SH010.zip.069",
+        "bytes": 16777216,
+        "sha256": "fb73ca0414bdccc5752e0d6a3bd873f96f37b42b724fbdd1b089ab82a801b3a9"
+      },
+      {
+        "name": "BlueShift_SH010.zip.070",
+        "bytes": 16777216,
+        "sha256": "e6a2f34ff7760e072e19b8936cba0bc1e6bd4ef10b279552de8baeae02b8fda3"
+      },
+      {
+        "name": "BlueShift_SH010.zip.071",
+        "bytes": 16777216,
+        "sha256": "99f004366c5c3d057f0c8df7422755cc65070b70807f0fa990c5406050f7396d"
+      },
+      {
+        "name": "BlueShift_SH010.zip.072",
+        "bytes": 16777216,
+        "sha256": "cbb863def71f80ab1071befdbb21e872b5d0a2d611141e7c338bb99285414827"
+      },
+      {
+        "name": "BlueShift_SH010.zip.073",
+        "bytes": 16777216,
+        "sha256": "99dbc635262a75fec9cbf628cfe8eb34419124a2c67e8327203fd2b6520b00d1"
+      },
+      {
+        "name": "BlueShift_SH010.zip.074",
+        "bytes": 16777216,
+        "sha256": "10cee51b9e3087ed9b0233daa0b42b4841d917cba6a012833cdc205e6a4bb9c6"
+      },
+      {
+        "name": "BlueShift_SH010.zip.075",
+        "bytes": 16777216,
+        "sha256": "3e27c9918991925b2c5872c0c46c78dcfcf228206b7ba828d54f971fbc4b5eed"
+      },
+      {
+        "name": "BlueShift_SH010.zip.076",
+        "bytes": 16777216,
+        "sha256": "eb2cfe075a9b0ca6a9d4ab9d3d89580353e745e919649b920def050795d56443"
+      },
+      {
+        "name": "BlueShift_SH010.zip.077",
+        "bytes": 16777216,
+        "sha256": "3501377f1599e083c07b1becbd3512169da8d9d24cb45da698dee173c51abf95"
+      },
+      {
+        "name": "BlueShift_SH010.zip.078",
+        "bytes": 16777216,
+        "sha256": "d1114a859dac0d92831bdf8a258ef90cf9f02ef8f41ab3e081aacb48a0006b1c"
+      },
+      {
+        "name": "BlueShift_SH010.zip.079",
+        "bytes": 16777216,
+        "sha256": "1dfe5da85cdd861c570a28369a551ba3d5b0017aa466d3eb37980549e6e9740f"
+      },
+      {
+        "name": "BlueShift_SH010.zip.080",
+        "bytes": 16777216,
+        "sha256": "613a43737e8523f660894f1dbc2eddbd5e970e3ffc72509ae2bb83816ac740ee"
+      },
+      {
+        "name": "BlueShift_SH010.zip.081",
+        "bytes": 16777216,
+        "sha256": "632afcc8a85a5736084a212130e1cdea231b5cb5903c9990f6748977916de930"
+      },
+      {
+        "name": "BlueShift_SH010.zip.082",
+        "bytes": 16777216,
+        "sha256": "c4b75591f34747fb9b9414ce8b886e9f56a4879476055d1bfd552c3e5a2efff8"
+      },
+      {
+        "name": "BlueShift_SH010.zip.083",
+        "bytes": 16777216,
+        "sha256": "aecdf019dab788965a908fead2e355a8c985e80473f5c95428be00dc3fd4631e"
+      },
+      {
+        "name": "BlueShift_SH010.zip.084",
+        "bytes": 16777216,
+        "sha256": "f668b85baa92be514b16bd33bca877dd995c5912e5b480b1917c4d5c9a309edd"
+      },
+      {
+        "name": "BlueShift_SH010.zip.085",
+        "bytes": 16777216,
+        "sha256": "3cdc8b31dad4d1a7d49bcb0a99ec6b25406206ebc2bd68959cddc8d35556ce78"
+      },
+      {
+        "name": "BlueShift_SH010.zip.086",
+        "bytes": 16777216,
+        "sha256": "1efbaea05c5593b734e285029eb6e6ea4e524f0f25219b8847062c71d91c0cc8"
+      },
+      {
+        "name": "BlueShift_SH010.zip.087",
+        "bytes": 16777216,
+        "sha256": "e493d5e69341e5782bfdaf3840b93c8dfc772463df6271ca52f45478d3fc4456"
+      },
+      {
+        "name": "BlueShift_SH010.zip.088",
+        "bytes": 16777216,
+        "sha256": "50b4ba613b0ada4c57d4a32e72c2caf159d49a27fe1a9114191b545d5fbd9aa8"
+      },
+      {
+        "name": "BlueShift_SH010.zip.089",
+        "bytes": 16777216,
+        "sha256": "e099fc0802f2707a2393fd021748eb766810e47355bdd6128cc5f084eb28d374"
+      },
+      {
+        "name": "BlueShift_SH010.zip.090",
+        "bytes": 16777216,
+        "sha256": "72e4bf3245b60b68f094dafc43688336e37cd8202af8f2c265e93b9f22f42307"
+      },
+      {
+        "name": "BlueShift_SH010.zip.091",
+        "bytes": 16777216,
+        "sha256": "0e7913d1733a1ea61c3b07f49a1d55a51b0cfde37ba53c395741a02d275655bc"
+      },
+      {
+        "name": "BlueShift_SH010.zip.092",
+        "bytes": 16777216,
+        "sha256": "9999587d5b21efbdc946a245ec4366036d23f782418ba5d4ca967c4dc3719d3c"
+      },
+      {
+        "name": "BlueShift_SH010.zip.093",
+        "bytes": 16777216,
+        "sha256": "ecd1f6c065c10934bdca9c7c2a628d8496c8d07c5a5fb0c54b24e4c243613426"
+      },
+      {
+        "name": "BlueShift_SH010.zip.094",
+        "bytes": 16777216,
+        "sha256": "eb8ec9c97b92007c068c4ad8c886a40e710f1437795fb056fdf309ed5b15b133"
+      },
+      {
+        "name": "BlueShift_SH010.zip.095",
+        "bytes": 16777216,
+        "sha256": "19c83befe99f09db10e395b0fb7c72114a60e4e96f2cbbc8d82d4c1446274d83"
+      },
+      {
+        "name": "BlueShift_SH010.zip.096",
+        "bytes": 16777216,
+        "sha256": "a1539cbd093479ce0bd8559990b9ab07de2e98ff0cc2a80463b847015ee4ff1e"
+      },
+      {
+        "name": "BlueShift_SH010.zip.097",
+        "bytes": 16777216,
+        "sha256": "b03879abc2b4184ec7087573c0b67950f8c2a79459d5b43033bf53ce5879ff1a"
+      },
+      {
+        "name": "BlueShift_SH010.zip.098",
+        "bytes": 16777216,
+        "sha256": "10833022b9802671d34d710ac1e48164e55fb4d268bc68742e5b7654c5656363"
+      },
+      {
+        "name": "BlueShift_SH010.zip.099",
+        "bytes": 16777216,
+        "sha256": "4efc7fce5c6c9a99eb794b5b4a79c6a97c46b74b8a3de2ed0e742c60b3cdd571"
+      },
+      {
+        "name": "BlueShift_SH010.zip.100",
+        "bytes": 16777216,
+        "sha256": "653673fca5c14027d77d3e07977fb2cfe6744b7262242dccc6a0eef0900d5d49"
+      },
+      {
+        "name": "BlueShift_SH010.zip.101",
+        "bytes": 16777216,
+        "sha256": "7259954704c9f467ede6f544b0b933b8aa5c80afaa76723b5b701cc449202e5d"
+      },
+      {
+        "name": "BlueShift_SH010.zip.102",
+        "bytes": 16777216,
+        "sha256": "ff078abd1c906093e3ca7112a5f568e651219e433d4b55df44c282e05706f374"
+      },
+      {
+        "name": "BlueShift_SH010.zip.103",
+        "bytes": 16777216,
+        "sha256": "84bc0ed0d4a1446f7c57c7d28cda389bc37ddeefa19717b5603561eecb3973b9"
+      },
+      {
+        "name": "BlueShift_SH010.zip.104",
+        "bytes": 16777216,
+        "sha256": "661c4b17f3b56336ca0a3931e35b4031232d9c486c0a63584575e8d627dae4e9"
+      },
+      {
+        "name": "BlueShift_SH010.zip.105",
+        "bytes": 14718923,
+        "sha256": "f3402c7e52d8cf49fd9c13c75902d114efe6eeb694570e970fd45680527e3a50"
+      }
+    ],
+    "sha256": "31d09fa588b58f74d6291ad7fe13a7a871357bfb264aee14f3b403588266012d",
+    "files": 240
+  },
+  {
+    "name": "BlueShift_SH020.zip",
+    "bytes": 2081158706,
+    "parts": [
+      {
+        "name": "BlueShift_SH020.zip.001",
+        "bytes": 16777216,
+        "sha256": "ad7e2d1f164b69f7e05c80270de467463b478e397804aef6e2ceb80dc9536e54"
+      },
+      {
+        "name": "BlueShift_SH020.zip.002",
+        "bytes": 16777216,
+        "sha256": "2fb2d29cca7f45ff5223c9a758aaec13f631ce734bb82c8a2eb53359f63a756e"
+      },
+      {
+        "name": "BlueShift_SH020.zip.003",
+        "bytes": 16777216,
+        "sha256": "ff8a65b576d98f083fc26f6fe96cfa8f16e52fb00799f48a156a78ed5a1d8676"
+      },
+      {
+        "name": "BlueShift_SH020.zip.004",
+        "bytes": 16777216,
+        "sha256": "9f062c130dff770a50ffe4760e972055bdd93c05248570db0865331d6a2c1b03"
+      },
+      {
+        "name": "BlueShift_SH020.zip.005",
+        "bytes": 16777216,
+        "sha256": "ff7681a7164691a63728399b21ccb348499541c0650273414c16ad666c6787f4"
+      },
+      {
+        "name": "BlueShift_SH020.zip.006",
+        "bytes": 16777216,
+        "sha256": "89ee124cb848988e594ade3365b0ae057dc326679c101224f88c2d7eed6a48c8"
+      },
+      {
+        "name": "BlueShift_SH020.zip.007",
+        "bytes": 16777216,
+        "sha256": "880bd12eed82b9ca55f60c1bfa95fbfca64fa6d38851630c578478071c25f36d"
+      },
+      {
+        "name": "BlueShift_SH020.zip.008",
+        "bytes": 16777216,
+        "sha256": "f14c30bd44d5fcad7b68afa12a370a200bc86a7d85d0778099f87146aeabc0f2"
+      },
+      {
+        "name": "BlueShift_SH020.zip.009",
+        "bytes": 16777216,
+        "sha256": "959582425762e1e5b4755817617c53295473d54e43c9f90ac0a2c0154272c9cf"
+      },
+      {
+        "name": "BlueShift_SH020.zip.010",
+        "bytes": 16777216,
+        "sha256": "a735635b60fc13bf3e595ec3942262156561f5f1feb31a8c97e5f67efdd75ec1"
+      },
+      {
+        "name": "BlueShift_SH020.zip.011",
+        "bytes": 16777216,
+        "sha256": "4a16bf6d801ab2d701c7a09d6745b2cf0a3e59ae9a6f41ebcd300cf1477c69d1"
+      },
+      {
+        "name": "BlueShift_SH020.zip.012",
+        "bytes": 16777216,
+        "sha256": "8e3da024980cd25fc8588979c515068168b43abbd5aafee42a82d7f3267d74ae"
+      },
+      {
+        "name": "BlueShift_SH020.zip.013",
+        "bytes": 16777216,
+        "sha256": "94a2dcf4bf92c01ab9360b749b91de35c44a4522425b7e10d7c74e15f774cbc7"
+      },
+      {
+        "name": "BlueShift_SH020.zip.014",
+        "bytes": 16777216,
+        "sha256": "a6ccbebb183fc51031e771fc45638df6fabbdddff6a90fabd3456aaaeb531c7e"
+      },
+      {
+        "name": "BlueShift_SH020.zip.015",
+        "bytes": 16777216,
+        "sha256": "92becbca873eac6b6a24af7b1dd0e3e3febb359ede29ea018ed8914acca45ebb"
+      },
+      {
+        "name": "BlueShift_SH020.zip.016",
+        "bytes": 16777216,
+        "sha256": "9dd4eee41d829f44270fe741845f7e29a751205abf3aaea48edb9b9d3efa31c9"
+      },
+      {
+        "name": "BlueShift_SH020.zip.017",
+        "bytes": 16777216,
+        "sha256": "00560b69c676f52c0e8a7bb89876a706ea032644a32e66825b9267918814f0b4"
+      },
+      {
+        "name": "BlueShift_SH020.zip.018",
+        "bytes": 16777216,
+        "sha256": "7b486813cc695b567d78cb31fd7a6a456ab84a9d034a5a0dc064720edf135894"
+      },
+      {
+        "name": "BlueShift_SH020.zip.019",
+        "bytes": 16777216,
+        "sha256": "80918c09e90717b3594129e7154928bfb55dbaa4b25ef6b75b70de8745beceac"
+      },
+      {
+        "name": "BlueShift_SH020.zip.020",
+        "bytes": 16777216,
+        "sha256": "6ad352173180e1b8a479d90b0f0a5f5775fccf75a1e611f6bf50c4a63bd986de"
+      },
+      {
+        "name": "BlueShift_SH020.zip.021",
+        "bytes": 16777216,
+        "sha256": "6b9157164152a36aac0449823462e04cd39029ce528685bc715d3f5b90d1fa50"
+      },
+      {
+        "name": "BlueShift_SH020.zip.022",
+        "bytes": 16777216,
+        "sha256": "5e846bcbe781d390b90bed6250051a4a2dbb5d5f1e45d0dafde88da271433d47"
+      },
+      {
+        "name": "BlueShift_SH020.zip.023",
+        "bytes": 16777216,
+        "sha256": "65c22fd746e13c41ce3b591d827be71d8c8d46630c6cfb7b166a74e18c9ed23c"
+      },
+      {
+        "name": "BlueShift_SH020.zip.024",
+        "bytes": 16777216,
+        "sha256": "73ad0791397d54de11b610c828a57a011527ea572fab1d44bfe4428fde523252"
+      },
+      {
+        "name": "BlueShift_SH020.zip.025",
+        "bytes": 16777216,
+        "sha256": "097aed9baa1d4edf18c3b26ef2bdb62a9ea3241d430c9a39e2b1715d8ef71948"
+      },
+      {
+        "name": "BlueShift_SH020.zip.026",
+        "bytes": 16777216,
+        "sha256": "498526a2fdd48f1166c3a198bcb7cf5c41b797a65197fcb838e6782d462b4438"
+      },
+      {
+        "name": "BlueShift_SH020.zip.027",
+        "bytes": 16777216,
+        "sha256": "cd56f20607379a5b666d6b110f5ba35c2a17231b943ca34c7fce69bb33d611c2"
+      },
+      {
+        "name": "BlueShift_SH020.zip.028",
+        "bytes": 16777216,
+        "sha256": "a459a910be0d94580b266f337a50a066e24484afddd790d1ceb0fb255c3d358c"
+      },
+      {
+        "name": "BlueShift_SH020.zip.029",
+        "bytes": 16777216,
+        "sha256": "d762ee6a8e25afd49283a23131f9fadbb2cc3cd814eb1eabfae089213d006907"
+      },
+      {
+        "name": "BlueShift_SH020.zip.030",
+        "bytes": 16777216,
+        "sha256": "a69f314ab8bc22ef78707a5a6374b7485b56949d57fb027ed8232f153acc6c70"
+      },
+      {
+        "name": "BlueShift_SH020.zip.031",
+        "bytes": 16777216,
+        "sha256": "735d5139b4593ded821be9d917f581bfb44c4e9e94263066b32447a5640f8265"
+      },
+      {
+        "name": "BlueShift_SH020.zip.032",
+        "bytes": 16777216,
+        "sha256": "8737af9226e15814d032733482d4e48569575e168bca6fed6348f25a3ebb2bc5"
+      },
+      {
+        "name": "BlueShift_SH020.zip.033",
+        "bytes": 16777216,
+        "sha256": "9dfe26af4d9a42b1808b56a81f58dfbde9d412833adeb8403a18c2ca455296e2"
+      },
+      {
+        "name": "BlueShift_SH020.zip.034",
+        "bytes": 16777216,
+        "sha256": "e46ff635c575e4c555682f2c950d237f904fa575293700b6729aad9304d32311"
+      },
+      {
+        "name": "BlueShift_SH020.zip.035",
+        "bytes": 16777216,
+        "sha256": "12120f914e5821213ace89807074a17dcaf776231c647e038d090d783c9fec61"
+      },
+      {
+        "name": "BlueShift_SH020.zip.036",
+        "bytes": 16777216,
+        "sha256": "f9693edf4ea1150f7f60c73e680403e37b17116b781e06d83f557eafd0a20ad6"
+      },
+      {
+        "name": "BlueShift_SH020.zip.037",
+        "bytes": 16777216,
+        "sha256": "6703478ff604ff8bdaf08c5bc544c7abde25a6d03497ffaeb5d0abbbad5ad9f0"
+      },
+      {
+        "name": "BlueShift_SH020.zip.038",
+        "bytes": 16777216,
+        "sha256": "5243a140b0185478f0f0b75d5c486496e83877508d888882591cf66b760f5c12"
+      },
+      {
+        "name": "BlueShift_SH020.zip.039",
+        "bytes": 16777216,
+        "sha256": "34964f594e3a6a996a3b872c5b706dfe6fa3d216f686bd99e92818f68259a7da"
+      },
+      {
+        "name": "BlueShift_SH020.zip.040",
+        "bytes": 16777216,
+        "sha256": "ada5b610e9082ab5bf5be27ecd1e3174778f1d82c11475d83dab5e42a351eed3"
+      },
+      {
+        "name": "BlueShift_SH020.zip.041",
+        "bytes": 16777216,
+        "sha256": "7661d874d57f9f19b656a27c209355e05a8da5a16d01e7aec03074a4d85a2d77"
+      },
+      {
+        "name": "BlueShift_SH020.zip.042",
+        "bytes": 16777216,
+        "sha256": "9923a48687d26a51e7c5860ad956ca8a7091e04e213e5507fa8b81527d562b9e"
+      },
+      {
+        "name": "BlueShift_SH020.zip.043",
+        "bytes": 16777216,
+        "sha256": "86c5c9865679cf2f5114c356eaf98c57b7252642c13c704599e927fc63850ca5"
+      },
+      {
+        "name": "BlueShift_SH020.zip.044",
+        "bytes": 16777216,
+        "sha256": "578f51da69014e807a40dc13f629bc793a2331c776bd181dea46da312b903c83"
+      },
+      {
+        "name": "BlueShift_SH020.zip.045",
+        "bytes": 16777216,
+        "sha256": "8e1e2696f93142aab99b864ae4022b9d5279d9c5547629a527bce224b9ad6f9b"
+      },
+      {
+        "name": "BlueShift_SH020.zip.046",
+        "bytes": 16777216,
+        "sha256": "d57e829647055596d32dc118839fd6a4539c122c283d66aa45bda9d00df385d3"
+      },
+      {
+        "name": "BlueShift_SH020.zip.047",
+        "bytes": 16777216,
+        "sha256": "9468194e0407ce71b720ae96625a4ef4311a775c1efa0df0b9c82ea726990768"
+      },
+      {
+        "name": "BlueShift_SH020.zip.048",
+        "bytes": 16777216,
+        "sha256": "03486ceeb235cfcaf5da7a65101fd9ca72d88f58f9ae5bc7f065679aaccaba9f"
+      },
+      {
+        "name": "BlueShift_SH020.zip.049",
+        "bytes": 16777216,
+        "sha256": "c98bfb269332be4d54a3f24575c46814620af07959ebcd06b62580d414b3527c"
+      },
+      {
+        "name": "BlueShift_SH020.zip.050",
+        "bytes": 16777216,
+        "sha256": "3117f7400835d1ea51608e16b1baba12543507758ff56dd40c77174db6ee9058"
+      },
+      {
+        "name": "BlueShift_SH020.zip.051",
+        "bytes": 16777216,
+        "sha256": "6a6fdc2c2c7d87c1c3aeabd4aed443919f4d23e42c50253a9c30499247393da6"
+      },
+      {
+        "name": "BlueShift_SH020.zip.052",
+        "bytes": 16777216,
+        "sha256": "b13b53b832b1abed82bd7d6783435ab93e01506b68951d80bf190e8f640c70c9"
+      },
+      {
+        "name": "BlueShift_SH020.zip.053",
+        "bytes": 16777216,
+        "sha256": "60b4d8a1bc5b357117e7fdb7319db018ef4b5ecd2edaf7aae5d90fbc295df58b"
+      },
+      {
+        "name": "BlueShift_SH020.zip.054",
+        "bytes": 16777216,
+        "sha256": "d5e0ccca3e2905aff1bcc26a9d59555bae23a098b456245ecc68b85ec3224dc7"
+      },
+      {
+        "name": "BlueShift_SH020.zip.055",
+        "bytes": 16777216,
+        "sha256": "2ce29ba2f39820918dbed40349e26197236c562f56598734641286e5b11a318b"
+      },
+      {
+        "name": "BlueShift_SH020.zip.056",
+        "bytes": 16777216,
+        "sha256": "4419843ca5432e7975b381b040dedb1c2d8a5d1675775372c0058b7b7afa0251"
+      },
+      {
+        "name": "BlueShift_SH020.zip.057",
+        "bytes": 16777216,
+        "sha256": "fb8c505aa9650761187d00eecd78d16f1a5eead4bb3de70778bb96a6458db37e"
+      },
+      {
+        "name": "BlueShift_SH020.zip.058",
+        "bytes": 16777216,
+        "sha256": "8981b8703bef7afb0e3c44b2a79da53f4a978cb646d51e09936e401d24fd75ba"
+      },
+      {
+        "name": "BlueShift_SH020.zip.059",
+        "bytes": 16777216,
+        "sha256": "0cf5dc160f62a9ffa4fa023a667368a4f1de4ed2a1432d969779523295d4bdf7"
+      },
+      {
+        "name": "BlueShift_SH020.zip.060",
+        "bytes": 16777216,
+        "sha256": "1ae36c599a2d163f7dae0c660dec2f29f912c415682ca5abdbe5ca5a020e4226"
+      },
+      {
+        "name": "BlueShift_SH020.zip.061",
+        "bytes": 16777216,
+        "sha256": "836dff0f2f96e87762108c3038b47a4aec1a691643638d1881353e1340a5d0ef"
+      },
+      {
+        "name": "BlueShift_SH020.zip.062",
+        "bytes": 16777216,
+        "sha256": "a6f552cf0a29ef2ecb9528b558cf8f7e844a15daf5efb24f34eaaf4ede4cb68f"
+      },
+      {
+        "name": "BlueShift_SH020.zip.063",
+        "bytes": 16777216,
+        "sha256": "65b800a7e979f1157304cdb921d255f65950c6bf8a7b1bafee5401fa557406e1"
+      },
+      {
+        "name": "BlueShift_SH020.zip.064",
+        "bytes": 16777216,
+        "sha256": "24f60e223746bcc9dceb05b191257b673fd43ab2e4f0412e3fc199e9b2df9c29"
+      },
+      {
+        "name": "BlueShift_SH020.zip.065",
+        "bytes": 16777216,
+        "sha256": "b21447a5ef681623c60ab58bf8f3cb9bfcab4532275994dba649d738b13588ec"
+      },
+      {
+        "name": "BlueShift_SH020.zip.066",
+        "bytes": 16777216,
+        "sha256": "0db9ffeede16d72ec5aaa48eaf2d03f4ddf4fcb716f0ec116620ef8d741a5495"
+      },
+      {
+        "name": "BlueShift_SH020.zip.067",
+        "bytes": 16777216,
+        "sha256": "f6fafe9210be81bdf3ee9dc2c020579eff923b5890f66920c6ae883f5d061f89"
+      },
+      {
+        "name": "BlueShift_SH020.zip.068",
+        "bytes": 16777216,
+        "sha256": "a74c4e49d47b14c7d19e418166d41841f85a7865cf9af680f35e9a23af99b99b"
+      },
+      {
+        "name": "BlueShift_SH020.zip.069",
+        "bytes": 16777216,
+        "sha256": "fde449311b5ae0331373ba723fedcff2947d2f0a28b4be8d23b224204e56c443"
+      },
+      {
+        "name": "BlueShift_SH020.zip.070",
+        "bytes": 16777216,
+        "sha256": "79a6ea0b2acd46620201d2f5d7d7ed5c0e5b393c67ee8906bb5a54e24cbe857d"
+      },
+      {
+        "name": "BlueShift_SH020.zip.071",
+        "bytes": 16777216,
+        "sha256": "bacf0b2a289d403661d27de0ec5a4582906f1c32e3747d79f789733b117d5f3d"
+      },
+      {
+        "name": "BlueShift_SH020.zip.072",
+        "bytes": 16777216,
+        "sha256": "60c713f7cc07f001ee4b2bf6dbaab1f1733520582d2ec2f081a28e2450f25724"
+      },
+      {
+        "name": "BlueShift_SH020.zip.073",
+        "bytes": 16777216,
+        "sha256": "3f944a3c47c38be3a302b471b86ddce474d26d281515d0f71ecaacfd216ef062"
+      },
+      {
+        "name": "BlueShift_SH020.zip.074",
+        "bytes": 16777216,
+        "sha256": "cb54aedb8ceb0acc0bee6708175731bf535b48646015d57436e7504e30557f6c"
+      },
+      {
+        "name": "BlueShift_SH020.zip.075",
+        "bytes": 16777216,
+        "sha256": "a669155368125798eebcbedc080a318af98e83c70681d81d736ebeb8b488b165"
+      },
+      {
+        "name": "BlueShift_SH020.zip.076",
+        "bytes": 16777216,
+        "sha256": "66d1b344b9fbc43a7edaa979383df43d1b05a1694bb96457bad7563c4a4f31ab"
+      },
+      {
+        "name": "BlueShift_SH020.zip.077",
+        "bytes": 16777216,
+        "sha256": "465e7c78f54deb7ddb0325eb56b5b48c3062e92509bdd486c600b290c4d8a117"
+      },
+      {
+        "name": "BlueShift_SH020.zip.078",
+        "bytes": 16777216,
+        "sha256": "2b22d39299158fa2ad1b226a764abcb72e3b0cd37ecb3d8ad164fae4d9eda67a"
+      },
+      {
+        "name": "BlueShift_SH020.zip.079",
+        "bytes": 16777216,
+        "sha256": "0f9ab749ed6439db3f996cb3d93f02485df32325a2c90b16e471747a2821df68"
+      },
+      {
+        "name": "BlueShift_SH020.zip.080",
+        "bytes": 16777216,
+        "sha256": "5213af1ae54dad33c42533c4dcf80292a6360548417cc2a9f2e532a86137e5b3"
+      },
+      {
+        "name": "BlueShift_SH020.zip.081",
+        "bytes": 16777216,
+        "sha256": "d573935d73c2461b13fde6c4fb1bcd3995da7e9b2a1b0d4e0a0460930c35bdb0"
+      },
+      {
+        "name": "BlueShift_SH020.zip.082",
+        "bytes": 16777216,
+        "sha256": "71707a353dd5098c4e7d62a7d2d7e14044753db2ab555df1e9dbf2920ab5f0c7"
+      },
+      {
+        "name": "BlueShift_SH020.zip.083",
+        "bytes": 16777216,
+        "sha256": "fa3307fa16408dd4e8504e97ddb5e19af2c48ec0a67460a8e34547c77e0a837e"
+      },
+      {
+        "name": "BlueShift_SH020.zip.084",
+        "bytes": 16777216,
+        "sha256": "eaa3291424901e1284177d9059dae50b939eda103d5553462083c233b8bb11ca"
+      },
+      {
+        "name": "BlueShift_SH020.zip.085",
+        "bytes": 16777216,
+        "sha256": "a826d5455b6bb04cb7a4c9f20a871f02856f0ec7c4d543b6ec4009b8de689eb1"
+      },
+      {
+        "name": "BlueShift_SH020.zip.086",
+        "bytes": 16777216,
+        "sha256": "1c3813323a88f669f56e7735dee9609d32d764c1761e93648463ba4e849d2ebb"
+      },
+      {
+        "name": "BlueShift_SH020.zip.087",
+        "bytes": 16777216,
+        "sha256": "4ef8d7a699969b299c67c941e7be3c4088350949ddf67ec707dd3c8f9156f1d3"
+      },
+      {
+        "name": "BlueShift_SH020.zip.088",
+        "bytes": 16777216,
+        "sha256": "1c2ce87f0f4c02d2940c31fb307348bbc229f2cc450253bd3fb39f1a5685180e"
+      },
+      {
+        "name": "BlueShift_SH020.zip.089",
+        "bytes": 16777216,
+        "sha256": "90c1c11bde06fd76663808d920c75dd581d1c10a991c67462c22b8b173956aa6"
+      },
+      {
+        "name": "BlueShift_SH020.zip.090",
+        "bytes": 16777216,
+        "sha256": "e0e88daeb8e60fc37b6e090a8b55fce463b8fdd1a4239d19aaead4eed72d1d28"
+      },
+      {
+        "name": "BlueShift_SH020.zip.091",
+        "bytes": 16777216,
+        "sha256": "591e86f7d28b7a4e853a268d362d1f551a1c8114444596903fb9249a1a440568"
+      },
+      {
+        "name": "BlueShift_SH020.zip.092",
+        "bytes": 16777216,
+        "sha256": "5fbbd37f215dbcb092e5c182bd1ac5474d8b0799eff1e07aed34b49c9040cb09"
+      },
+      {
+        "name": "BlueShift_SH020.zip.093",
+        "bytes": 16777216,
+        "sha256": "de9ae7f0251532859721e1842215fadb8cda309a20a33bbacc8755ac8aebfcaa"
+      },
+      {
+        "name": "BlueShift_SH020.zip.094",
+        "bytes": 16777216,
+        "sha256": "dcd46d2e75ccbfdffe353c8ad28f88ce136561fee00e2bf14bc6c1e38eff1088"
+      },
+      {
+        "name": "BlueShift_SH020.zip.095",
+        "bytes": 16777216,
+        "sha256": "fbbbbf9bb85533038c7969bf246b5f7313959c79791ec4536286c4cf8b97dba7"
+      },
+      {
+        "name": "BlueShift_SH020.zip.096",
+        "bytes": 16777216,
+        "sha256": "802a2be564858da85ba1b6ebfa5c0f014f549a30ab1d7f10285e040dfc68e194"
+      },
+      {
+        "name": "BlueShift_SH020.zip.097",
+        "bytes": 16777216,
+        "sha256": "b40230b82bf34d4ce270775cb22e1564c20d296874f45315b9d899fee3286743"
+      },
+      {
+        "name": "BlueShift_SH020.zip.098",
+        "bytes": 16777216,
+        "sha256": "d8950e2c9e170b3ea814ad5b23a10ee93845df9162268f22b2f1d3eb7f47ee77"
+      },
+      {
+        "name": "BlueShift_SH020.zip.099",
+        "bytes": 16777216,
+        "sha256": "9218ef2d4ced966c8753b24364922945cd2864c7a4e9bcf7e2e7b4992182dd72"
+      },
+      {
+        "name": "BlueShift_SH020.zip.100",
+        "bytes": 16777216,
+        "sha256": "4fcc8802251459f917f4e31cd179b98137abc1f0fc3a17b49588c8c06fe0af42"
+      },
+      {
+        "name": "BlueShift_SH020.zip.101",
+        "bytes": 16777216,
+        "sha256": "e007c3adb0c49cd16ad1d850329420da999a279a84573d039b7dcb24f3f5bd2f"
+      },
+      {
+        "name": "BlueShift_SH020.zip.102",
+        "bytes": 16777216,
+        "sha256": "26462bd00855292ca86f07d6b4886ce94399deb6b7540493c2e6858b361ac44f"
+      },
+      {
+        "name": "BlueShift_SH020.zip.103",
+        "bytes": 16777216,
+        "sha256": "53c1664670d89dee7b4e67ba6461fe7ed84389286b4da3bf04fd6abc927bc6b5"
+      },
+      {
+        "name": "BlueShift_SH020.zip.104",
+        "bytes": 16777216,
+        "sha256": "5aa2e320ca9dba81610ed3f6defc84fe8b8c0dca2cadaca9004ceb482d5506f7"
+      },
+      {
+        "name": "BlueShift_SH020.zip.105",
+        "bytes": 16777216,
+        "sha256": "2b0c2df6756c48a34b45d3075813c84d56475584c79f1cb9e03295e6b1bd83df"
+      },
+      {
+        "name": "BlueShift_SH020.zip.106",
+        "bytes": 16777216,
+        "sha256": "78da9eda6548bca8c57d00024232a647b4f1dd7069c83516e2aa1d74c16d75fb"
+      },
+      {
+        "name": "BlueShift_SH020.zip.107",
+        "bytes": 16777216,
+        "sha256": "b2b913b421489d41de0d422ffabbcf543f913da773ee6bdb97aa8600c5829025"
+      },
+      {
+        "name": "BlueShift_SH020.zip.108",
+        "bytes": 16777216,
+        "sha256": "3f7c4ba9a0cafb668038e74bda12a07dc77cc4ab22bd37e87123994154d5af70"
+      },
+      {
+        "name": "BlueShift_SH020.zip.109",
+        "bytes": 16777216,
+        "sha256": "c55fb769dee8482d9c5806c0e07f248d63b63018ea68ed0a844d7828275e27fe"
+      },
+      {
+        "name": "BlueShift_SH020.zip.110",
+        "bytes": 16777216,
+        "sha256": "a20a7d95052f7802eefdf499dad069d1a33ab7afcc341f8670a77b6b80879ad1"
+      },
+      {
+        "name": "BlueShift_SH020.zip.111",
+        "bytes": 16777216,
+        "sha256": "49d2fc7e232943f73ffa6b91de2879cb3728f126cd8ea2f52ce6b6c201ada62a"
+      },
+      {
+        "name": "BlueShift_SH020.zip.112",
+        "bytes": 16777216,
+        "sha256": "155d67f71eeb2e934e6ca1a6d888401a94f53e4a3dd25aaed6f4c174a7f5f8d1"
+      },
+      {
+        "name": "BlueShift_SH020.zip.113",
+        "bytes": 16777216,
+        "sha256": "578a0d51f36f4b8cb0844bedc3086b1ee192037a6c230049bd2ea06d54e1cd01"
+      },
+      {
+        "name": "BlueShift_SH020.zip.114",
+        "bytes": 16777216,
+        "sha256": "0af73c9ba58fd52573dc55c64bfdbc76ae1eb905f399e065c8209d00de0bbb48"
+      },
+      {
+        "name": "BlueShift_SH020.zip.115",
+        "bytes": 16777216,
+        "sha256": "d0f128c598ac1f1a0a92b014ae516b38d9af0a2a36e6c7c6c3384e31e7180e67"
+      },
+      {
+        "name": "BlueShift_SH020.zip.116",
+        "bytes": 16777216,
+        "sha256": "e7547b5fc091f0e77f1c53ad28ccbc9bf1099af20989edc3faeb1248d25a3644"
+      },
+      {
+        "name": "BlueShift_SH020.zip.117",
+        "bytes": 16777216,
+        "sha256": "c1ca8b83c85404f912594a9bab83f419162fdceb3b86825d4e80518361663eb9"
+      },
+      {
+        "name": "BlueShift_SH020.zip.118",
+        "bytes": 16777216,
+        "sha256": "22ccf576ac68d4fc21252cefd01a75b521c8c97dbe71fb4920c4e6c63352bd89"
+      },
+      {
+        "name": "BlueShift_SH020.zip.119",
+        "bytes": 16777216,
+        "sha256": "b539f5ccaf83c80a9b9a81af26be31e03d3eef6292497e09b8dd9e5ff297bafb"
+      },
+      {
+        "name": "BlueShift_SH020.zip.120",
+        "bytes": 16777216,
+        "sha256": "dd924c8c8e3ec67e10c024cdb9e6115270a4beb8a4aa218731c3f5aab10abb29"
+      },
+      {
+        "name": "BlueShift_SH020.zip.121",
+        "bytes": 16777216,
+        "sha256": "3372752032bb0c6fdd5089233dda82e380143404fcb6459101850a15b99dab09"
+      },
+      {
+        "name": "BlueShift_SH020.zip.122",
+        "bytes": 16777216,
+        "sha256": "b0d725537dd1cdab61d65226706c94b30b76726133367322ef8e3c5b13485f62"
+      },
+      {
+        "name": "BlueShift_SH020.zip.123",
+        "bytes": 16777216,
+        "sha256": "a250d59e03a20102789b3227d16815ae521f4cde2b546d0c47e40673407309b0"
+      },
+      {
+        "name": "BlueShift_SH020.zip.124",
+        "bytes": 16777216,
+        "sha256": "052097f0bac12b0dd2605f68b59996c5a3df8cecd5a8032752d74dc0e9dc9fef"
+      },
+      {
+        "name": "BlueShift_SH020.zip.125",
+        "bytes": 783922,
+        "sha256": "4944e0e21d91c954899d21a9ee61b0c3f51f22eedfbd0d411ff84521d4a1f172"
+      }
+    ],
+    "sha256": "bdfe5853cd013e99acefde76e9c50c7b0f2a7d55050dd9690fa8c5d92de4f93a",
+    "files": 240
+  },
+  {
+    "name": "BlueShift_SH030.zip",
+    "bytes": 2303188348,
+    "parts": [
+      {
+        "name": "BlueShift_SH030.zip.001",
+        "bytes": 16777216,
+        "sha256": "491f8d8f74c0645743a4b3fdb5abfcd4bac7a339704030b61a813161e394be6a"
+      },
+      {
+        "name": "BlueShift_SH030.zip.002",
+        "bytes": 16777216,
+        "sha256": "a250c6798e9a0cb785120565e4b57fc9faae633ca16ce3f6c3d77443e75f78f2"
+      },
+      {
+        "name": "BlueShift_SH030.zip.003",
+        "bytes": 16777216,
+        "sha256": "dc789cccb2ba2b208cd07965199bd032538e9a5275b46ffe5f859c0fa21e9769"
+      },
+      {
+        "name": "BlueShift_SH030.zip.004",
+        "bytes": 16777216,
+        "sha256": "c7fc51727bd7b5f792042ea484960826f1e5f9e5ceae7ee83901e18bfd93591b"
+      },
+      {
+        "name": "BlueShift_SH030.zip.005",
+        "bytes": 16777216,
+        "sha256": "d37808d9deab15e84407f6e66a569b917c5d1d29d6bb0b925d89a60e2cb83818"
+      },
+      {
+        "name": "BlueShift_SH030.zip.006",
+        "bytes": 16777216,
+        "sha256": "b07f9cce63c24c578c4c84d11366c3d1414b55f9a98edd77bafa71e90747217c"
+      },
+      {
+        "name": "BlueShift_SH030.zip.007",
+        "bytes": 16777216,
+        "sha256": "2e017967dafff31e785b41b099cd6402516496242a912e2989e59d4ee848be2a"
+      },
+      {
+        "name": "BlueShift_SH030.zip.008",
+        "bytes": 16777216,
+        "sha256": "690688871ea025e7a51afd296048b40e134ad4ff77bed3d146688e945d0b00f8"
+      },
+      {
+        "name": "BlueShift_SH030.zip.009",
+        "bytes": 16777216,
+        "sha256": "0cf6155a6bc8b7ac65c50690cc56587a29866000067b0e164ebb91703df6ca78"
+      },
+      {
+        "name": "BlueShift_SH030.zip.010",
+        "bytes": 16777216,
+        "sha256": "b6cc4707625be45a2f6cf5dc4038f64114871f9988357ed4e1a9312162ec6df9"
+      },
+      {
+        "name": "BlueShift_SH030.zip.011",
+        "bytes": 16777216,
+        "sha256": "6e4c17bcc0ad33e99f5260a9c9668b1bfffa8181faa47a92161ee732817a78aa"
+      },
+      {
+        "name": "BlueShift_SH030.zip.012",
+        "bytes": 16777216,
+        "sha256": "a2987c86d66a4138a89648b2b2839aba22658ae70d7d7dbb93c7f3169eeaf07d"
+      },
+      {
+        "name": "BlueShift_SH030.zip.013",
+        "bytes": 16777216,
+        "sha256": "7b0510509ad62e7a5ab31d70039ea71fd9c641ac92464286fb8be6d3a721a21e"
+      },
+      {
+        "name": "BlueShift_SH030.zip.014",
+        "bytes": 16777216,
+        "sha256": "d9f69c86938eef53536e56de2607836acba0d64936499da2053f37eb53037ea2"
+      },
+      {
+        "name": "BlueShift_SH030.zip.015",
+        "bytes": 16777216,
+        "sha256": "3d1d39335a18917c55e518d0009987330da47ee0cfb22269f5d5426da58afd82"
+      },
+      {
+        "name": "BlueShift_SH030.zip.016",
+        "bytes": 16777216,
+        "sha256": "683811f8ed159526731452e1941d409c78e53d04d4281b712201325d13bccaaa"
+      },
+      {
+        "name": "BlueShift_SH030.zip.017",
+        "bytes": 16777216,
+        "sha256": "7a89e883ac9f8d4fe96a3081d987fe7e3a79ffb3ddbb6976ea90fb77ba02f8eb"
+      },
+      {
+        "name": "BlueShift_SH030.zip.018",
+        "bytes": 16777216,
+        "sha256": "88da6fb0317e75abc1d28dfab04f250b3f5bffd2e62e2ac26ab91ac195f86581"
+      },
+      {
+        "name": "BlueShift_SH030.zip.019",
+        "bytes": 16777216,
+        "sha256": "7f11b41665b38d8043a2e94f3fa157403e5d80b8ceef278ba532809e77d859e2"
+      },
+      {
+        "name": "BlueShift_SH030.zip.020",
+        "bytes": 16777216,
+        "sha256": "664d1f0e75d6be61577836c35e18db93dbc6eece2fa4516bae2803c3e168784c"
+      },
+      {
+        "name": "BlueShift_SH030.zip.021",
+        "bytes": 16777216,
+        "sha256": "ca55cf90cdbe2d07cdcad084485ab7018510d99282ddec606bdbd5b6eb7f059c"
+      },
+      {
+        "name": "BlueShift_SH030.zip.022",
+        "bytes": 16777216,
+        "sha256": "72f16a7d22728852ed568b802dcb90cf4cdbcfc51943aa46d4aa434195922b63"
+      },
+      {
+        "name": "BlueShift_SH030.zip.023",
+        "bytes": 16777216,
+        "sha256": "88065b035381e615ab9e2ba41f0562d1ce399277386788a1602be4784fc2913c"
+      },
+      {
+        "name": "BlueShift_SH030.zip.024",
+        "bytes": 16777216,
+        "sha256": "472661fc7b76c17fb817b31570f796e7ea3cff73b4cdf3452438a81fa85c8b72"
+      },
+      {
+        "name": "BlueShift_SH030.zip.025",
+        "bytes": 16777216,
+        "sha256": "f92dc339131cd813a6da730d0acd52029a65ccbd2e05e25d84b44c8ffc16d300"
+      },
+      {
+        "name": "BlueShift_SH030.zip.026",
+        "bytes": 16777216,
+        "sha256": "5e578656eecb37a8c0d437f7bb48b117514af762db04f1df2fa077afa68846ef"
+      },
+      {
+        "name": "BlueShift_SH030.zip.027",
+        "bytes": 16777216,
+        "sha256": "9a57fbcaf7b89b839a8001301c4c42c8978e88d73f42055519d7951ba706e6f0"
+      },
+      {
+        "name": "BlueShift_SH030.zip.028",
+        "bytes": 16777216,
+        "sha256": "734b869cdce173781ab291d55f83a55bd7aadb6df067e2dd750f758e36ff6087"
+      },
+      {
+        "name": "BlueShift_SH030.zip.029",
+        "bytes": 16777216,
+        "sha256": "45edc6a2b61b34fb228f4da44598f04b6f0388ab0f266f87b4a8b59a02816181"
+      },
+      {
+        "name": "BlueShift_SH030.zip.030",
+        "bytes": 16777216,
+        "sha256": "523bde1e55202a0bc27ca33c9fc0318dc9173d3fc56f1d157ab9eb909c888ffd"
+      },
+      {
+        "name": "BlueShift_SH030.zip.031",
+        "bytes": 16777216,
+        "sha256": "ec58ac0d65ccb2dd54a71844f9fdecf0218c2ececbf270b4a73034ba4a0047c0"
+      },
+      {
+        "name": "BlueShift_SH030.zip.032",
+        "bytes": 16777216,
+        "sha256": "ad0852c82fad50e3a796fcaf1e3590a9aa5b0ff49302ed95fcf6097ba0354cc8"
+      },
+      {
+        "name": "BlueShift_SH030.zip.033",
+        "bytes": 16777216,
+        "sha256": "45af7317122cecb58fcd0ba3bccb3409ffef6753e6da513f7af477120bcf4f94"
+      },
+      {
+        "name": "BlueShift_SH030.zip.034",
+        "bytes": 16777216,
+        "sha256": "0e4a36a68f6fc6aaed499db02d2c1603ea5459ff1b8090c1a3e911bbf258234b"
+      },
+      {
+        "name": "BlueShift_SH030.zip.035",
+        "bytes": 16777216,
+        "sha256": "9a336e912e4253f6f00ce90603654cbbdea6238e305f3e40691f46beab514e16"
+      },
+      {
+        "name": "BlueShift_SH030.zip.036",
+        "bytes": 16777216,
+        "sha256": "34900b0d7f8dc956b5212f70bde7b4e1e03d3f8be01ac6d0f46a12b64a6f73ec"
+      },
+      {
+        "name": "BlueShift_SH030.zip.037",
+        "bytes": 16777216,
+        "sha256": "e549a8dfe0e4c3ee41d04fc065e19fb937940fa778f7d8a9ba0f059e2009f222"
+      },
+      {
+        "name": "BlueShift_SH030.zip.038",
+        "bytes": 16777216,
+        "sha256": "36a2e872e60d92f99dc925342b81a3c75bead61c2bf34baa5a1698437808100a"
+      },
+      {
+        "name": "BlueShift_SH030.zip.039",
+        "bytes": 16777216,
+        "sha256": "4f583f58a4f5e83ab90f03a89b111e31e4cf138b8e79156358a206e9bf9ab7ef"
+      },
+      {
+        "name": "BlueShift_SH030.zip.040",
+        "bytes": 16777216,
+        "sha256": "cf8976a076a44a3dac4a8f819c6537980b825d60e1e8b87002ee94c1018303fc"
+      },
+      {
+        "name": "BlueShift_SH030.zip.041",
+        "bytes": 16777216,
+        "sha256": "1ba58b55f902a85f01b0b1cdc9f06ab3275a0633cb5d3bc74089511db38798b1"
+      },
+      {
+        "name": "BlueShift_SH030.zip.042",
+        "bytes": 16777216,
+        "sha256": "5bff592f2f279809a765f579c5fee6b797a123bea03f1bda919c0a694ba37de8"
+      },
+      {
+        "name": "BlueShift_SH030.zip.043",
+        "bytes": 16777216,
+        "sha256": "038407c822f5f73cf35b91d4bf91e7f89f3f2b665b13fbbf60c71d69320ca014"
+      },
+      {
+        "name": "BlueShift_SH030.zip.044",
+        "bytes": 16777216,
+        "sha256": "ef8c107c0c12db239e2778b602052bb6e1d20712c09c7780bc68c2b8fa38e436"
+      },
+      {
+        "name": "BlueShift_SH030.zip.045",
+        "bytes": 16777216,
+        "sha256": "95f6dbe7aee7d70820816d6fbaf7fe78e9d831f50acc9d6c0af369288efc5e90"
+      },
+      {
+        "name": "BlueShift_SH030.zip.046",
+        "bytes": 16777216,
+        "sha256": "6791ca6b7d573ba8cc9aaab1a0e7d6e1afc07ea3e6c5a73f8aff147c337cae3d"
+      },
+      {
+        "name": "BlueShift_SH030.zip.047",
+        "bytes": 16777216,
+        "sha256": "e1caaa875f057731242fed8b92e4a6095fe936eb835afb8968f86912fff1b3be"
+      },
+      {
+        "name": "BlueShift_SH030.zip.048",
+        "bytes": 16777216,
+        "sha256": "a51256dd8f9147afceabb3c49c396ebde07b5ae444e38878f2ed05aa508479bb"
+      },
+      {
+        "name": "BlueShift_SH030.zip.049",
+        "bytes": 16777216,
+        "sha256": "7f8004b28c27f8894664410a03893b35ea0938a92c3d67fd3db0a09615a753d0"
+      },
+      {
+        "name": "BlueShift_SH030.zip.050",
+        "bytes": 16777216,
+        "sha256": "847c5e47f12d24ab91f6f3f2c5aa84fc98d513a4e74bb23d67b3aed53fcb1881"
+      },
+      {
+        "name": "BlueShift_SH030.zip.051",
+        "bytes": 16777216,
+        "sha256": "66eeee56a3a854d14100adfc48b4c1c17acac02afda047cdd39c81688f619731"
+      },
+      {
+        "name": "BlueShift_SH030.zip.052",
+        "bytes": 16777216,
+        "sha256": "3c743c436d88d43288007b10614491c937020fe06483c5663f253c70d4ea9085"
+      },
+      {
+        "name": "BlueShift_SH030.zip.053",
+        "bytes": 16777216,
+        "sha256": "d15778ebc082683100968c766e56e1444d8def76d1052b133e109eff214d0832"
+      },
+      {
+        "name": "BlueShift_SH030.zip.054",
+        "bytes": 16777216,
+        "sha256": "3bb0d7282c5aac4369dde3c2623baa2a7fd40b5e17fb4564795f147a8edaf955"
+      },
+      {
+        "name": "BlueShift_SH030.zip.055",
+        "bytes": 16777216,
+        "sha256": "c3d169e2cd216927a6bfb8b479853c9f70f235c120aaf18e6e4270a54797922f"
+      },
+      {
+        "name": "BlueShift_SH030.zip.056",
+        "bytes": 16777216,
+        "sha256": "9f7c0331e2d324a314a8ab703d50d6f163c3c8b24c31407a9b1cfde128b42485"
+      },
+      {
+        "name": "BlueShift_SH030.zip.057",
+        "bytes": 16777216,
+        "sha256": "ae614b76da13e8a050489bc72cd52affe0be7a0d75ef54aac1a7e47c84a4113e"
+      },
+      {
+        "name": "BlueShift_SH030.zip.058",
+        "bytes": 16777216,
+        "sha256": "e73ece4cb7eaa1f738274c0bbfb3e05297940e5f4100ffed2d119aede20e5bdb"
+      },
+      {
+        "name": "BlueShift_SH030.zip.059",
+        "bytes": 16777216,
+        "sha256": "5307aee6d1288cfc909909a63e80f311c022d785d9c42978f68940dcefb2d64c"
+      },
+      {
+        "name": "BlueShift_SH030.zip.060",
+        "bytes": 16777216,
+        "sha256": "c72e8d00ce782719418ffdb3e5b6b95dc02f850697227a55a2286a8352fec9ff"
+      },
+      {
+        "name": "BlueShift_SH030.zip.061",
+        "bytes": 16777216,
+        "sha256": "bfdafb95ea24979340858e29964b775322155d5d4dca06e6c40472973e8b24d4"
+      },
+      {
+        "name": "BlueShift_SH030.zip.062",
+        "bytes": 16777216,
+        "sha256": "042513683d57778931fdb13e57df7fde991d489e51449e7b3ed800050e2cc9ea"
+      },
+      {
+        "name": "BlueShift_SH030.zip.063",
+        "bytes": 16777216,
+        "sha256": "e4e6922ea8c481407726fd0bcf1a5439535276eee5a6cf72a46f3caf49cd0627"
+      },
+      {
+        "name": "BlueShift_SH030.zip.064",
+        "bytes": 16777216,
+        "sha256": "dd718170292774f5686eff5cc16cfca18de77df8425462b28bb9e50fb9fed8a5"
+      },
+      {
+        "name": "BlueShift_SH030.zip.065",
+        "bytes": 16777216,
+        "sha256": "fe7a70d21c835612bf820c5c407eb6bd43e1021b23bdf87a486ddfafc0a62fa7"
+      },
+      {
+        "name": "BlueShift_SH030.zip.066",
+        "bytes": 16777216,
+        "sha256": "a9b0e5693eba2b227152dd015374f177fa4cd3642e2cd257f94521d2b5b6d98b"
+      },
+      {
+        "name": "BlueShift_SH030.zip.067",
+        "bytes": 16777216,
+        "sha256": "7ad1f5ec1a6a5c7feab1e5901d3d952c037322ef1e7faf17284aca78513ffa99"
+      },
+      {
+        "name": "BlueShift_SH030.zip.068",
+        "bytes": 16777216,
+        "sha256": "972e410fe03f1a7c210322c3be3a963bb868eb818006fc6d5e0ce494411ebc1e"
+      },
+      {
+        "name": "BlueShift_SH030.zip.069",
+        "bytes": 16777216,
+        "sha256": "e761cf590c8d88d69b9403a521243e79a96e47cbd080720c92340f1ece72b650"
+      },
+      {
+        "name": "BlueShift_SH030.zip.070",
+        "bytes": 16777216,
+        "sha256": "b82927247dae50a94c3fc29c57892799506e1da8778325884da1657836164294"
+      },
+      {
+        "name": "BlueShift_SH030.zip.071",
+        "bytes": 16777216,
+        "sha256": "b61accf028a418f5681e8d8883b93b73fc45090aa9cd158ab7cb23d7eeeb69e0"
+      },
+      {
+        "name": "BlueShift_SH030.zip.072",
+        "bytes": 16777216,
+        "sha256": "35bbc8f83527833b3dd8baff6288e54f4538d02796f009ee4cfaffdace61373f"
+      },
+      {
+        "name": "BlueShift_SH030.zip.073",
+        "bytes": 16777216,
+        "sha256": "062334b8bf67d574236e4bd09621c195722dadefa37658b95beb7e5c8068877a"
+      },
+      {
+        "name": "BlueShift_SH030.zip.074",
+        "bytes": 16777216,
+        "sha256": "e09ce468224ffdf62dcc4a8e406052f222864a0a7fb698131e6f9187c5e7467f"
+      },
+      {
+        "name": "BlueShift_SH030.zip.075",
+        "bytes": 16777216,
+        "sha256": "0658f2d44b80f5535c71d38d9e3cfdf23fe9d0c72683ffb2ae62a10429b66b07"
+      },
+      {
+        "name": "BlueShift_SH030.zip.076",
+        "bytes": 16777216,
+        "sha256": "ad1c6e1a9c3940da12aa80a8dc354fb97e0cdadd9160de5873ef28c5830b2bda"
+      },
+      {
+        "name": "BlueShift_SH030.zip.077",
+        "bytes": 16777216,
+        "sha256": "91c02976c6f9e4200f9174873d3c7557dace245b8fbbfbbe0559572f8daad530"
+      },
+      {
+        "name": "BlueShift_SH030.zip.078",
+        "bytes": 16777216,
+        "sha256": "d099f61de2326fbc6bb2aa2329547034eb3dc283c33ce4e6d18150534a5eac63"
+      },
+      {
+        "name": "BlueShift_SH030.zip.079",
+        "bytes": 16777216,
+        "sha256": "4cbce4332ce933278cd91bd325c186aab951c8ce0392ab8ae10230f7fd6e0243"
+      },
+      {
+        "name": "BlueShift_SH030.zip.080",
+        "bytes": 16777216,
+        "sha256": "7b76f5f964f14bbf1a2eb4832e818dd6d0927f31fb742e4d8ace4822ea406923"
+      },
+      {
+        "name": "BlueShift_SH030.zip.081",
+        "bytes": 16777216,
+        "sha256": "20238e2e4aefe13a5a316b8483d93a8b39d9f24aa6265bf8ae01308385a0c3d0"
+      },
+      {
+        "name": "BlueShift_SH030.zip.082",
+        "bytes": 16777216,
+        "sha256": "f5d1b257652b9c1e985da3122de1ef8c463d07f5574f946d04e55a10794f45ea"
+      },
+      {
+        "name": "BlueShift_SH030.zip.083",
+        "bytes": 16777216,
+        "sha256": "3f6c407346b1d20e254fbfe040b5433b6b90b1740a5ce0d1fcf285d446afde3e"
+      },
+      {
+        "name": "BlueShift_SH030.zip.084",
+        "bytes": 16777216,
+        "sha256": "4a04e7b744f3fa07354267e97f9383a97355e8b031d106428fd81a7ab30b0cd5"
+      },
+      {
+        "name": "BlueShift_SH030.zip.085",
+        "bytes": 16777216,
+        "sha256": "8d73e420ed56a9fb949b93b6a0f21b2b67df1ae0a1b63a49d0112560480eccfc"
+      },
+      {
+        "name": "BlueShift_SH030.zip.086",
+        "bytes": 16777216,
+        "sha256": "0c1e853dcd4c576684164cfa88f0b1d5f11fb636dc848c4979201ddaa2adeda2"
+      },
+      {
+        "name": "BlueShift_SH030.zip.087",
+        "bytes": 16777216,
+        "sha256": "1ad294350aa2742d0367343c8833b05e806f579a8783e68358a9e17fee91e8cc"
+      },
+      {
+        "name": "BlueShift_SH030.zip.088",
+        "bytes": 16777216,
+        "sha256": "d0a8481ca148b8a68cfcb5a2d3271f7e0ad51b8b11f0523fe6fc3a316dff423f"
+      },
+      {
+        "name": "BlueShift_SH030.zip.089",
+        "bytes": 16777216,
+        "sha256": "49ef1bdb439307a6c8361d1b166cb82d8fcaef81334fa3c41c35f3692e1b86b3"
+      },
+      {
+        "name": "BlueShift_SH030.zip.090",
+        "bytes": 16777216,
+        "sha256": "fe7e6e1553592447768cb1ef87e71cacc4931f753a0516768a36ec073e8217c0"
+      },
+      {
+        "name": "BlueShift_SH030.zip.091",
+        "bytes": 16777216,
+        "sha256": "63773cd8e5e29f413a441dbe57f9911d18d0224d421293473a4ad76ed2b0ed4e"
+      },
+      {
+        "name": "BlueShift_SH030.zip.092",
+        "bytes": 16777216,
+        "sha256": "27c6acb0fab91c4909db65dcb5acb33f82b6c6a9824ff1d76b6c128e371ec086"
+      },
+      {
+        "name": "BlueShift_SH030.zip.093",
+        "bytes": 16777216,
+        "sha256": "b06cde1fcb8206b56b08929a2e5143f29378e1e1ca4903d3312cee1eadf0acb1"
+      },
+      {
+        "name": "BlueShift_SH030.zip.094",
+        "bytes": 16777216,
+        "sha256": "bb3bc44af9349916fad4ed98ee85825d5697edbb7ce0ac0b5c5925ff558c519c"
+      },
+      {
+        "name": "BlueShift_SH030.zip.095",
+        "bytes": 16777216,
+        "sha256": "98d2a663227a758bad0ccf2fe83790c7751ba5f67bd59c40039951058bdcd5db"
+      },
+      {
+        "name": "BlueShift_SH030.zip.096",
+        "bytes": 16777216,
+        "sha256": "8662014c6183bd24f93e25564bf853c9ae0b65c8b2d0e675bbc79875433a97a5"
+      },
+      {
+        "name": "BlueShift_SH030.zip.097",
+        "bytes": 16777216,
+        "sha256": "24405ad372045fc5b93e42a23f86d877059102fc988868a6f4a01c94eab09cfc"
+      },
+      {
+        "name": "BlueShift_SH030.zip.098",
+        "bytes": 16777216,
+        "sha256": "754b1efab0a337299a3c4edfd8ab9330d3be0f130783b7932c75d8e89d020e98"
+      },
+      {
+        "name": "BlueShift_SH030.zip.099",
+        "bytes": 16777216,
+        "sha256": "ec941eaa628d1bbef95b8ce66cb3626ae138428100923fe11d70c96f3c500b9d"
+      },
+      {
+        "name": "BlueShift_SH030.zip.100",
+        "bytes": 16777216,
+        "sha256": "516ce390f0178ca6fd3bb418b2af6bf5611fd67ac8afdeff7fb2827495c3ebd5"
+      },
+      {
+        "name": "BlueShift_SH030.zip.101",
+        "bytes": 16777216,
+        "sha256": "b68e7a58657bcc83dcdc5ad550d579e661c0689677b683ef4a5f351db7bc35ea"
+      },
+      {
+        "name": "BlueShift_SH030.zip.102",
+        "bytes": 16777216,
+        "sha256": "997e8bfb069f1c366cacc54ee6c1e8739e189afff80cc51eb06ecf7850f687f8"
+      },
+      {
+        "name": "BlueShift_SH030.zip.103",
+        "bytes": 16777216,
+        "sha256": "5f8ebaa52b0f64a03038417a5eada53d0e9f1c262e3a842428cdb280c9b1c8ed"
+      },
+      {
+        "name": "BlueShift_SH030.zip.104",
+        "bytes": 16777216,
+        "sha256": "e5843161ab6b8427319a5f4774d9bc7f60e604b59affa0de4bc80f376b06622a"
+      },
+      {
+        "name": "BlueShift_SH030.zip.105",
+        "bytes": 16777216,
+        "sha256": "360f187822c931bd67db268a9a1af7f22b2c8b8c3c316f147fce2f51a47a7216"
+      },
+      {
+        "name": "BlueShift_SH030.zip.106",
+        "bytes": 16777216,
+        "sha256": "672b6e59b1d02a5324c4e867dd9f5bf2162574695c8afa771cae4554ae727873"
+      },
+      {
+        "name": "BlueShift_SH030.zip.107",
+        "bytes": 16777216,
+        "sha256": "e750d2c6ca8a082b01187223ab19431b4f94bbde626f67aa7637265a4d4abc93"
+      },
+      {
+        "name": "BlueShift_SH030.zip.108",
+        "bytes": 16777216,
+        "sha256": "a2882d6ff929f0863310ba10adfce4364deade180a7176f89540e4931b10c3b7"
+      },
+      {
+        "name": "BlueShift_SH030.zip.109",
+        "bytes": 16777216,
+        "sha256": "8184630fed18dfdaf0c7814265c87e53f26091a3c66fa6f140095a2bf563b85d"
+      },
+      {
+        "name": "BlueShift_SH030.zip.110",
+        "bytes": 16777216,
+        "sha256": "4f68f5d507c841134e585bb2c6c912eba9d22f67fdc7428b351bf0b11187b05d"
+      },
+      {
+        "name": "BlueShift_SH030.zip.111",
+        "bytes": 16777216,
+        "sha256": "8120a8b548a748149e7d414d98eff552a6347846af6449183ecfc87c5a61ac0b"
+      },
+      {
+        "name": "BlueShift_SH030.zip.112",
+        "bytes": 16777216,
+        "sha256": "8693c83ebcff48dc014d3e2e7e2edeaee277e77cde4d4429994112b5ae4c1a13"
+      },
+      {
+        "name": "BlueShift_SH030.zip.113",
+        "bytes": 16777216,
+        "sha256": "d9b27651adf84db234d8c4cb5c6da12b71cb8160d62ea19b762032d061a44374"
+      },
+      {
+        "name": "BlueShift_SH030.zip.114",
+        "bytes": 16777216,
+        "sha256": "3a22eb0249a00c819264ae4ea92185e41b3083e754988504e55a382046392e85"
+      },
+      {
+        "name": "BlueShift_SH030.zip.115",
+        "bytes": 16777216,
+        "sha256": "05884bf15645a8448275d7fca5c65b3c1732db63004b5ab029669d69964a04c6"
+      },
+      {
+        "name": "BlueShift_SH030.zip.116",
+        "bytes": 16777216,
+        "sha256": "2043ee85e51a7545631107803761be0bd51b01b336865c8243e681d0281da5ee"
+      },
+      {
+        "name": "BlueShift_SH030.zip.117",
+        "bytes": 16777216,
+        "sha256": "fda5f716df3b5162784320ee7fd7937890d8be2bfb376730b227ed1a101e11aa"
+      },
+      {
+        "name": "BlueShift_SH030.zip.118",
+        "bytes": 16777216,
+        "sha256": "ef70bae2cf94dac282ff66d95b5f160a0f2dff7cec58bb7efd64af5519f7ce27"
+      },
+      {
+        "name": "BlueShift_SH030.zip.119",
+        "bytes": 16777216,
+        "sha256": "0031ca5c761735c41919005ba64c64c5b03aa18f91827bae812511915bcb5ad2"
+      },
+      {
+        "name": "BlueShift_SH030.zip.120",
+        "bytes": 16777216,
+        "sha256": "c0bc6482c7228a6526350d72bc7566a146bc717c7ad0bfdb71083ac1acce188d"
+      },
+      {
+        "name": "BlueShift_SH030.zip.121",
+        "bytes": 16777216,
+        "sha256": "bb382ae4f838784214d97fa2dd4fd01ce7e414ae189bd575bbd1d76b84d9a964"
+      },
+      {
+        "name": "BlueShift_SH030.zip.122",
+        "bytes": 16777216,
+        "sha256": "d22126124dab1993412760e52fd5031fce9fbc77e1c8109906243f1410660429"
+      },
+      {
+        "name": "BlueShift_SH030.zip.123",
+        "bytes": 16777216,
+        "sha256": "637d50c07f2a13d5a4724575d688c16517eb3aa023db1e450895959bbbe2d5ca"
+      },
+      {
+        "name": "BlueShift_SH030.zip.124",
+        "bytes": 16777216,
+        "sha256": "e157d88a84373db3b4d6ac4cf4188a16088d64f992c152cebd0b60c57990122b"
+      },
+      {
+        "name": "BlueShift_SH030.zip.125",
+        "bytes": 16777216,
+        "sha256": "2036240ca6684e7d32e738ccc63bdea8f9e51ac6d6a5313bad3755b2873297dc"
+      },
+      {
+        "name": "BlueShift_SH030.zip.126",
+        "bytes": 16777216,
+        "sha256": "02cba8941e0a49c7ce97e94f904f145fd90b20fadb255a1930e8e3a2112a02b5"
+      },
+      {
+        "name": "BlueShift_SH030.zip.127",
+        "bytes": 16777216,
+        "sha256": "3031220101606907fbee1524a1601d1a7f6eee3b775fb1667d35c8184fa5e080"
+      },
+      {
+        "name": "BlueShift_SH030.zip.128",
+        "bytes": 16777216,
+        "sha256": "aa1b3a6da5dba7b6cc8c7c7090523872a055bc0f3a80704118fc2072662e2225"
+      },
+      {
+        "name": "BlueShift_SH030.zip.129",
+        "bytes": 16777216,
+        "sha256": "30aa4645ee8aff022af5f8b99fb633429a44170a9f6d8321c5322a8d0513a944"
+      },
+      {
+        "name": "BlueShift_SH030.zip.130",
+        "bytes": 16777216,
+        "sha256": "e16254387e4a084c841a87eefd0f88e9ebe366831e3ebf72ffd94d09ef75606b"
+      },
+      {
+        "name": "BlueShift_SH030.zip.131",
+        "bytes": 16777216,
+        "sha256": "65c9546268be7a1f372fc0c143263b1f984fbb2319a622edc9821192113a3706"
+      },
+      {
+        "name": "BlueShift_SH030.zip.132",
+        "bytes": 16777216,
+        "sha256": "9915e4bb8a74ff8a0e6df4610e0240b010b4459663cf21f921531c0eeb939155"
+      },
+      {
+        "name": "BlueShift_SH030.zip.133",
+        "bytes": 16777216,
+        "sha256": "07b0425dae755dcba971d2a089b808ce57631dc9b23582ea5d68aecf09c6e682"
+      },
+      {
+        "name": "BlueShift_SH030.zip.134",
+        "bytes": 16777216,
+        "sha256": "2b7e8be59a19dc4a81c3a2a4ab02ffaaeeacab17fd18275a99b832961270dcff"
+      },
+      {
+        "name": "BlueShift_SH030.zip.135",
+        "bytes": 16777216,
+        "sha256": "56e9544e8b2a36e7bd5f757f6a6e04a28e5d6d3b8476d5c00e99b90c894d835b"
+      },
+      {
+        "name": "BlueShift_SH030.zip.136",
+        "bytes": 16777216,
+        "sha256": "e20635b4ca0c488bfdc2d1a9df816cb86ec10c8678d4f18ccf00431f600a3554"
+      },
+      {
+        "name": "BlueShift_SH030.zip.137",
+        "bytes": 16777216,
+        "sha256": "086035d595e0734bd242a99003552f6fad5c2ec3432630eb8fb0eeecb857429c"
+      },
+      {
+        "name": "BlueShift_SH030.zip.138",
+        "bytes": 4709756,
+        "sha256": "47d594e84f401aa44fc469e174540e44d6b9323e1d04cc4c007569dcb7ccceee"
+      }
+    ],
+    "sha256": "8d57e611310e2d24e697b359cf066ad9a4723efb0f2247d4eb6aaf1794acbd8f",
+    "files": 240
+  },
+  {
+    "name": "BlueShift_SH040.zip",
+    "bytes": 1465390779,
+    "parts": [
+      {
+        "name": "BlueShift_SH040.zip.001",
+        "bytes": 16777216,
+        "sha256": "33d2ebafdb043df799002290aed610ced6c790d0e418d9423f4de896f6dd6a4a"
+      },
+      {
+        "name": "BlueShift_SH040.zip.002",
+        "bytes": 16777216,
+        "sha256": "3ca223bde47d09ea25d404adf76480266766114f6d881088df1f64f0fda4da1f"
+      },
+      {
+        "name": "BlueShift_SH040.zip.003",
+        "bytes": 16777216,
+        "sha256": "814132e6098eee76cff0ad1301af5aa474a47c4ebd87a6b6bb3da279178fbbc2"
+      },
+      {
+        "name": "BlueShift_SH040.zip.004",
+        "bytes": 16777216,
+        "sha256": "c2997cadf887e63fdaf13b8d4e70256a960535967f53b35ae3da3ceced7db2ba"
+      },
+      {
+        "name": "BlueShift_SH040.zip.005",
+        "bytes": 16777216,
+        "sha256": "461da2a8a3426fa10e403822fddc263894ec98619a6be7c652ad34bcca82d56b"
+      },
+      {
+        "name": "BlueShift_SH040.zip.006",
+        "bytes": 16777216,
+        "sha256": "d3972ee660e8abcf6ffbb8f95d28983ea1a922fb7a44f2fd2c54d2c9c50f9017"
+      },
+      {
+        "name": "BlueShift_SH040.zip.007",
+        "bytes": 16777216,
+        "sha256": "98ac2623afcde319cdf8a64b77d56a25dcbe581df5dfa1d91c279275d985d774"
+      },
+      {
+        "name": "BlueShift_SH040.zip.008",
+        "bytes": 16777216,
+        "sha256": "c9bc6ca15e3d28f8409aa59e9fe30fbf973ab5b0e48913749e2ca15ed5b71f7f"
+      },
+      {
+        "name": "BlueShift_SH040.zip.009",
+        "bytes": 16777216,
+        "sha256": "a871f4fbfd10448f9fd571cc26d4d04c3fb614e73f5c447730a0fe2f27616b97"
+      },
+      {
+        "name": "BlueShift_SH040.zip.010",
+        "bytes": 16777216,
+        "sha256": "5dcd28ca3a30f397a395d6419b031012864781c16acdb1917adc18793d97a8ac"
+      },
+      {
+        "name": "BlueShift_SH040.zip.011",
+        "bytes": 16777216,
+        "sha256": "d5646cb65a428398e91fbdfdcfbf910387b8e010ed7b4752be27d3f20a6409d4"
+      },
+      {
+        "name": "BlueShift_SH040.zip.012",
+        "bytes": 16777216,
+        "sha256": "fa0bf403cfdb16f6d41f8b1e7139c343023728dc627132f6af2026ae4a162bde"
+      },
+      {
+        "name": "BlueShift_SH040.zip.013",
+        "bytes": 16777216,
+        "sha256": "d6ffbe2796f888ad127b3a46025ef818a7027b8ffecaee890aaf13999d612b23"
+      },
+      {
+        "name": "BlueShift_SH040.zip.014",
+        "bytes": 16777216,
+        "sha256": "e1b6e9827f14ccd5f37ad82ae7a779d0a8990db9f64df1351ffc5aefb42c6a4c"
+      },
+      {
+        "name": "BlueShift_SH040.zip.015",
+        "bytes": 16777216,
+        "sha256": "992c873732e13cff1fe69b93706ed4ad651a69af98a641fc02e7396fed0582fd"
+      },
+      {
+        "name": "BlueShift_SH040.zip.016",
+        "bytes": 16777216,
+        "sha256": "e1a18bcef5006efbbcabb597bf5c5be1a3f2741e300198975d56498b6cecfb4e"
+      },
+      {
+        "name": "BlueShift_SH040.zip.017",
+        "bytes": 16777216,
+        "sha256": "199099ba465eda591709246017c0c7ab40ac2662b25eb2689709c67aecdbcbf0"
+      },
+      {
+        "name": "BlueShift_SH040.zip.018",
+        "bytes": 16777216,
+        "sha256": "c61d4555b4b27c2fece909d343a5b4607451702bc055c41b60913e1afdc5cca1"
+      },
+      {
+        "name": "BlueShift_SH040.zip.019",
+        "bytes": 16777216,
+        "sha256": "cff9bf4e13ee1cf809b17404b5e24941cde6e7210269334fdf6b8c5f339ca16a"
+      },
+      {
+        "name": "BlueShift_SH040.zip.020",
+        "bytes": 16777216,
+        "sha256": "1230e1643e54f3bb6479d4e77858cd5028c6db81b08b2c06f6ef13865f322f6f"
+      },
+      {
+        "name": "BlueShift_SH040.zip.021",
+        "bytes": 16777216,
+        "sha256": "b1ddd6bf1b12038a324a58bc88589b400ba5597a6da7514d202498ac7554352f"
+      },
+      {
+        "name": "BlueShift_SH040.zip.022",
+        "bytes": 16777216,
+        "sha256": "7d8ff44ae8bbbfaf45c7f96b79d32e0cb62aff34929f43027238e0c3c1e6a5cb"
+      },
+      {
+        "name": "BlueShift_SH040.zip.023",
+        "bytes": 16777216,
+        "sha256": "9e574c2d55344f0d60817e14d35b823db08a7fa5dcb210c55539314eaa71737d"
+      },
+      {
+        "name": "BlueShift_SH040.zip.024",
+        "bytes": 16777216,
+        "sha256": "6afa032f5adadd9091103336404799c31f49a0154b09d44374996446f895fb39"
+      },
+      {
+        "name": "BlueShift_SH040.zip.025",
+        "bytes": 16777216,
+        "sha256": "9060ba50471f78a8858508c8b93dfc00ff134e2afc89e21682c968f623dc396c"
+      },
+      {
+        "name": "BlueShift_SH040.zip.026",
+        "bytes": 16777216,
+        "sha256": "4e4dc013b20e36ce8fab020126746ebe272ef76f4c038f83fe874807591ccfe2"
+      },
+      {
+        "name": "BlueShift_SH040.zip.027",
+        "bytes": 16777216,
+        "sha256": "cfe8f7ed17074568c9f119a16519905dd6e1575b176c2926a5e7816330bd6a33"
+      },
+      {
+        "name": "BlueShift_SH040.zip.028",
+        "bytes": 16777216,
+        "sha256": "3ae81231d785d8c6acbf631b8c7f5e34866fe8c05ba2bfa5ccb362f584de0f1e"
+      },
+      {
+        "name": "BlueShift_SH040.zip.029",
+        "bytes": 16777216,
+        "sha256": "f8d5554e38485d32ff72653e24ed1538fd1cb8405695a5742303692e7fe9a5be"
+      },
+      {
+        "name": "BlueShift_SH040.zip.030",
+        "bytes": 16777216,
+        "sha256": "65eb1d2d40fc49fab507ec6766e773b8c2393c9207949289add9cf6d6edd4592"
+      },
+      {
+        "name": "BlueShift_SH040.zip.031",
+        "bytes": 16777216,
+        "sha256": "7a7e9b57aa4fafdb720d6e90479bdb02b195a24fd4d1d2f29ed20ffc9cdf20f5"
+      },
+      {
+        "name": "BlueShift_SH040.zip.032",
+        "bytes": 16777216,
+        "sha256": "279195a31aca3965148708a0d2654528077f8297cc835f1a6f13944703513ef6"
+      },
+      {
+        "name": "BlueShift_SH040.zip.033",
+        "bytes": 16777216,
+        "sha256": "3f3ebb2b1af3dfe02316188e65a78b1c6d4b68e374b012fbb765a7a5d5256ea8"
+      },
+      {
+        "name": "BlueShift_SH040.zip.034",
+        "bytes": 16777216,
+        "sha256": "e5bc5fc11510ee9f09f294b7c7b8cbf0c33b954dc544a7ab53a0685cb60aa24e"
+      },
+      {
+        "name": "BlueShift_SH040.zip.035",
+        "bytes": 16777216,
+        "sha256": "376f33bb2598b52021b07f5cc647e8f695d7064de323b64fbaaff3ee3c01e032"
+      },
+      {
+        "name": "BlueShift_SH040.zip.036",
+        "bytes": 16777216,
+        "sha256": "6fd35589a05f96fe648a535a16f5957624c8addace733ffc869daa2d35ba2a47"
+      },
+      {
+        "name": "BlueShift_SH040.zip.037",
+        "bytes": 16777216,
+        "sha256": "15f984e0d41473e6788da17d71a5b52eb60c9f84c8db25ce585449442bd261bd"
+      },
+      {
+        "name": "BlueShift_SH040.zip.038",
+        "bytes": 16777216,
+        "sha256": "6f2ac172376253e71f81dd3e5bbfdf758f96bd0d0ae1fde6a804a4bfedbdb947"
+      },
+      {
+        "name": "BlueShift_SH040.zip.039",
+        "bytes": 16777216,
+        "sha256": "24c7fdc0a67dc9218231a777ff4f54f67e405678385bc254722247840c3481a7"
+      },
+      {
+        "name": "BlueShift_SH040.zip.040",
+        "bytes": 16777216,
+        "sha256": "1cbd7d472fd539237af197ed383e733ac12506992a930e954849975993f6bb58"
+      },
+      {
+        "name": "BlueShift_SH040.zip.041",
+        "bytes": 16777216,
+        "sha256": "3b909ce7c7f0d3d901a07a180fcf1993190852a6b46315277ddb113b1e29a345"
+      },
+      {
+        "name": "BlueShift_SH040.zip.042",
+        "bytes": 16777216,
+        "sha256": "0291413810a2c6075b40f2663f30e0256cc5b7590859d51774d8e3fadd046061"
+      },
+      {
+        "name": "BlueShift_SH040.zip.043",
+        "bytes": 16777216,
+        "sha256": "4f90348d2e3ea3d80abbed20fc44cc6ae202f2de8fae4a32312816f1bfc90f36"
+      },
+      {
+        "name": "BlueShift_SH040.zip.044",
+        "bytes": 16777216,
+        "sha256": "e2a71ee79b33005fe7fc1601aa95d1a99c067e412e1b6be38264a7ddece07a5b"
+      },
+      {
+        "name": "BlueShift_SH040.zip.045",
+        "bytes": 16777216,
+        "sha256": "e050e59fd604aade6c197f2615270ba7bff5d1f4072c30e101b609812eb3faa3"
+      },
+      {
+        "name": "BlueShift_SH040.zip.046",
+        "bytes": 16777216,
+        "sha256": "9607d8326a50e83856bef2a60d6c2e576149015a0338a31a86117caf20ca9ac7"
+      },
+      {
+        "name": "BlueShift_SH040.zip.047",
+        "bytes": 16777216,
+        "sha256": "4db5bb0088dc4e83a90dfde778f25bcddaec395b0b4f11e60a27b43b08c53fc2"
+      },
+      {
+        "name": "BlueShift_SH040.zip.048",
+        "bytes": 16777216,
+        "sha256": "13d04868a9df401fddd68c3fdf81c93ec7feeeab3221646f9608a145e9a9de80"
+      },
+      {
+        "name": "BlueShift_SH040.zip.049",
+        "bytes": 16777216,
+        "sha256": "e9a99837f57b31c59df2b7800f1cbd1abd58d17015d8c9046d326980af36b758"
+      },
+      {
+        "name": "BlueShift_SH040.zip.050",
+        "bytes": 16777216,
+        "sha256": "b6d85c126a36a49c80ea5087edf651f41c60b03faa9ac73f0c38e31b40d01cfe"
+      },
+      {
+        "name": "BlueShift_SH040.zip.051",
+        "bytes": 16777216,
+        "sha256": "5c70cd1b464a85e650bc8cc28eb1d8ffb4d0fb4354e1d0c9420a1a2a7e18c9cb"
+      },
+      {
+        "name": "BlueShift_SH040.zip.052",
+        "bytes": 16777216,
+        "sha256": "bb4f4125c7aacc3ad0b02635d8d1e7644f9fb0ea00a913116329596d5b903f17"
+      },
+      {
+        "name": "BlueShift_SH040.zip.053",
+        "bytes": 16777216,
+        "sha256": "38268574434cfd4987a1dc54de54cb7569530d9ae45df5b7fc699764294fe295"
+      },
+      {
+        "name": "BlueShift_SH040.zip.054",
+        "bytes": 16777216,
+        "sha256": "3d12a7f9b902257dbab571c7e7acd2fbaa758c616033fbcdf6ab09e3475aa239"
+      },
+      {
+        "name": "BlueShift_SH040.zip.055",
+        "bytes": 16777216,
+        "sha256": "50c3b733018114342872118ca5b143c32dac62acff59b79374480d9e7ca878fd"
+      },
+      {
+        "name": "BlueShift_SH040.zip.056",
+        "bytes": 16777216,
+        "sha256": "95e773d19b8e504f9fc3878783f19c924cecac841ce2a673b514c8c1fd714204"
+      },
+      {
+        "name": "BlueShift_SH040.zip.057",
+        "bytes": 16777216,
+        "sha256": "0955f64c95a91d90a15b1f951f831b781fd3e142e49ed0dad66bfa48d13f0d99"
+      },
+      {
+        "name": "BlueShift_SH040.zip.058",
+        "bytes": 16777216,
+        "sha256": "abb28a982315fbd4a8ce0e447b7a042d3411ad7ffe722519b2d2ed07a5383f3f"
+      },
+      {
+        "name": "BlueShift_SH040.zip.059",
+        "bytes": 16777216,
+        "sha256": "af4751312e99f285e64ef73ac79223c0e7e4e618d1422abadf94fd3f0582fa36"
+      },
+      {
+        "name": "BlueShift_SH040.zip.060",
+        "bytes": 16777216,
+        "sha256": "2a3513671e1bda72dcb2ef012c5669c1f4d9a1a010bdbeb1abc1a4ba7adc4ccc"
+      },
+      {
+        "name": "BlueShift_SH040.zip.061",
+        "bytes": 16777216,
+        "sha256": "335ef2eeafdf8f62cdca4ef89f86daeb1dbb923d6fc1095691fb791f8421b424"
+      },
+      {
+        "name": "BlueShift_SH040.zip.062",
+        "bytes": 16777216,
+        "sha256": "94797460065412da53b38bb33612447363cbcc39adcb30448e4bc7c1672b2e74"
+      },
+      {
+        "name": "BlueShift_SH040.zip.063",
+        "bytes": 16777216,
+        "sha256": "6224945dd13be58881387ae27acfcad3fbf3d9de1aa0095c88cffc2b78e3fec4"
+      },
+      {
+        "name": "BlueShift_SH040.zip.064",
+        "bytes": 16777216,
+        "sha256": "b93722363ea5d1e5de5a85678e93896179ef00b12d0e919c3fd757fb973eca32"
+      },
+      {
+        "name": "BlueShift_SH040.zip.065",
+        "bytes": 16777216,
+        "sha256": "5673f4dc07304af7c36a4c2cf7d562af3f4185494bb1cd9e6f9e33444962c3e2"
+      },
+      {
+        "name": "BlueShift_SH040.zip.066",
+        "bytes": 16777216,
+        "sha256": "cc1be688860a93877fbc77e2ff2e305280181bdce3c960894b3ef149b44e9f13"
+      },
+      {
+        "name": "BlueShift_SH040.zip.067",
+        "bytes": 16777216,
+        "sha256": "73b60e5b5aaf546e81586918f3150562c422e4d257bf600aac99ce730d1bd623"
+      },
+      {
+        "name": "BlueShift_SH040.zip.068",
+        "bytes": 16777216,
+        "sha256": "c12df72bab4cd17e69e43cfc5117ab695b4ad5409ec4b792b3401731f888ca72"
+      },
+      {
+        "name": "BlueShift_SH040.zip.069",
+        "bytes": 16777216,
+        "sha256": "b3f59f55817846e3a29102806993039c163f29fce67154c5dd862f4f726b6a85"
+      },
+      {
+        "name": "BlueShift_SH040.zip.070",
+        "bytes": 16777216,
+        "sha256": "8b95122eb69f02c0d7ccfd51c0a2963f3f6a05d2e41d6b5726bc8a60f64db3aa"
+      },
+      {
+        "name": "BlueShift_SH040.zip.071",
+        "bytes": 16777216,
+        "sha256": "806831474c6f23ba60e0cdfe89f0ea8dcd68416ede439dc62f779d19c60331eb"
+      },
+      {
+        "name": "BlueShift_SH040.zip.072",
+        "bytes": 16777216,
+        "sha256": "69fe3f01437530c0b5bd1f77baa6d8ce239accae24a50dc4de8bb5c7c6e61c28"
+      },
+      {
+        "name": "BlueShift_SH040.zip.073",
+        "bytes": 16777216,
+        "sha256": "6ae0e14c5244b8b145a80407ad46111170566ed2853e7a83cc794daa3bc23aec"
+      },
+      {
+        "name": "BlueShift_SH040.zip.074",
+        "bytes": 16777216,
+        "sha256": "16074b314599b3bb9039974f41c995ad7c5bd2b797dd892dcd2ad11ab547e2b7"
+      },
+      {
+        "name": "BlueShift_SH040.zip.075",
+        "bytes": 16777216,
+        "sha256": "23ff2684922e2294bf9b5a5cbcdda066d422abf86d4c93a3e44d302390834954"
+      },
+      {
+        "name": "BlueShift_SH040.zip.076",
+        "bytes": 16777216,
+        "sha256": "9cbca60b938e67a4144ae83ee125b6c23adab8775ffeabc87067e5831c25a29c"
+      },
+      {
+        "name": "BlueShift_SH040.zip.077",
+        "bytes": 16777216,
+        "sha256": "86a3c42c9e1e8b58756782bb8479b828d1232873a911ad74b149eaf3ef22006c"
+      },
+      {
+        "name": "BlueShift_SH040.zip.078",
+        "bytes": 16777216,
+        "sha256": "2234d7caf8fad3ed8535197b2cac83909ceff9061dd100f00f66151eb9d755c6"
+      },
+      {
+        "name": "BlueShift_SH040.zip.079",
+        "bytes": 16777216,
+        "sha256": "31a15a9d6db9e86d5dd1f740fb162604fce99fc3d48fbe54f0be9c2cd15366a6"
+      },
+      {
+        "name": "BlueShift_SH040.zip.080",
+        "bytes": 16777216,
+        "sha256": "5d1ab62057c19a677bdcede784375031828e167e68544fbb5ab71fb63cb7845b"
+      },
+      {
+        "name": "BlueShift_SH040.zip.081",
+        "bytes": 16777216,
+        "sha256": "a141e23cc68e22d89db9ef5112ed4f930af28f166813fcaebd12bb4ced1c6494"
+      },
+      {
+        "name": "BlueShift_SH040.zip.082",
+        "bytes": 16777216,
+        "sha256": "4f6be2eb2941e62c31f5af41401621a37a8f4701c1bdd8a4e4b2aa25dd922ed4"
+      },
+      {
+        "name": "BlueShift_SH040.zip.083",
+        "bytes": 16777216,
+        "sha256": "2964007a8ff583ae6e62915639aca0baa9c2159454b4f7aea5a8936a7f7ad994"
+      },
+      {
+        "name": "BlueShift_SH040.zip.084",
+        "bytes": 16777216,
+        "sha256": "7978aa5bd24a9467c9a60be3fc26547e9550761c9d8affd8ddd71d14e4292a4d"
+      },
+      {
+        "name": "BlueShift_SH040.zip.085",
+        "bytes": 16777216,
+        "sha256": "4bd1fc34422a78bb291dbf345350c29b4bad6e63b5ce303410e9bf09f56e9121"
+      },
+      {
+        "name": "BlueShift_SH040.zip.086",
+        "bytes": 16777216,
+        "sha256": "b0dc92be490a03ad247d4754c749fac09b00ed9866f47e98afc148020e4a6d33"
+      },
+      {
+        "name": "BlueShift_SH040.zip.087",
+        "bytes": 16777216,
+        "sha256": "07cb804dd543475b63fc3ca527312979c7c9e55d904cd0a2870155dbc6408951"
+      },
+      {
+        "name": "BlueShift_SH040.zip.088",
+        "bytes": 5772987,
+        "sha256": "ed5cf84b934cf26448c49528638d99fd6b9a523e8590bcc15391143baa0678e1"
+      }
+    ],
+    "sha256": "df84da6feaa0ac06d51bbc154393230c7f7fb6205016eebbdb4ad8b6de78c506",
+    "files": 240
+  },
+  {
+    "name": "BlueShift_SH050.zip",
+    "bytes": 1563153351,
+    "parts": [
+      {
+        "name": "BlueShift_SH050.zip.001",
+        "bytes": 16777216,
+        "sha256": "ba28ce7c6f1157295c8a1a93918cd7cfc3da526481fd2746605b212368022645"
+      },
+      {
+        "name": "BlueShift_SH050.zip.002",
+        "bytes": 16777216,
+        "sha256": "54a056f7e47b014d4a47b0963c2d3b8532f40bf358900f94fad24a6b788761b7"
+      },
+      {
+        "name": "BlueShift_SH050.zip.003",
+        "bytes": 16777216,
+        "sha256": "170512ec8abbf64d1fc2c5516d44bccd66c5b76fc771a3d74a1cdaccd4a38b91"
+      },
+      {
+        "name": "BlueShift_SH050.zip.004",
+        "bytes": 16777216,
+        "sha256": "b44b7162ef9a48dd9160ef4b5618f775f226a1649f2b2fac58de3e0afe5cc09f"
+      },
+      {
+        "name": "BlueShift_SH050.zip.005",
+        "bytes": 16777216,
+        "sha256": "efa3e547ef69b0dc8cc110ab2d5a58951cdc53b4dfa52f553a55a3b513aba3d4"
+      },
+      {
+        "name": "BlueShift_SH050.zip.006",
+        "bytes": 16777216,
+        "sha256": "32c964fa5ce37a67e2d67d05f33c8fa3b52f133d2233c0d1dfa4562bcb81c1ed"
+      },
+      {
+        "name": "BlueShift_SH050.zip.007",
+        "bytes": 16777216,
+        "sha256": "f9bf3fefeba78ee2bda0153e44bb717715aa654f87d623e18b373ae26fa9ec85"
+      },
+      {
+        "name": "BlueShift_SH050.zip.008",
+        "bytes": 16777216,
+        "sha256": "754b7e0855c20fc057574ac8b0e8951747473ab3da39ae1c8fddac3c16c4db55"
+      },
+      {
+        "name": "BlueShift_SH050.zip.009",
+        "bytes": 16777216,
+        "sha256": "430495ec2955af421ffb4144a3a5cf359d97bfe2878f615c77fff1204f01ee40"
+      },
+      {
+        "name": "BlueShift_SH050.zip.010",
+        "bytes": 16777216,
+        "sha256": "a33a12eab2c448bcb5ffa7082a93a1c71aa872ac6efa6896d5c1f4c056c3afef"
+      },
+      {
+        "name": "BlueShift_SH050.zip.011",
+        "bytes": 16777216,
+        "sha256": "287c92cfcd9c4defa21d74ff7b7c5f93b59cca299f45d9e8ed826fb288e57473"
+      },
+      {
+        "name": "BlueShift_SH050.zip.012",
+        "bytes": 16777216,
+        "sha256": "d37224eb3a9a4603d4687813871258d18cc5fe432e45ff78111fabc5613409cd"
+      },
+      {
+        "name": "BlueShift_SH050.zip.013",
+        "bytes": 16777216,
+        "sha256": "b0f1f999073640fa43984cd6e77bafee860df0ae583ad3561254bc48060bbec3"
+      },
+      {
+        "name": "BlueShift_SH050.zip.014",
+        "bytes": 16777216,
+        "sha256": "6875f7ba5785a2f6b5cec4f700b0fc8f2960f1f62e24585acbbf29f7851042a9"
+      },
+      {
+        "name": "BlueShift_SH050.zip.015",
+        "bytes": 16777216,
+        "sha256": "4113b07ce250d95f9d5e6a9c77665cacf8f69670143977477b5b1cb17ec34cd2"
+      },
+      {
+        "name": "BlueShift_SH050.zip.016",
+        "bytes": 16777216,
+        "sha256": "2b991f7137e8c6ced800be2f3ccfbea0dae36ca5f275f389ef5a9eceb11c8ee4"
+      },
+      {
+        "name": "BlueShift_SH050.zip.017",
+        "bytes": 16777216,
+        "sha256": "5f070e988121bcb63f34991bea46a36649c9a40de983dbb72f4f46b9274233d6"
+      },
+      {
+        "name": "BlueShift_SH050.zip.018",
+        "bytes": 16777216,
+        "sha256": "6a743498a5ec2a49ae3f1859163f493cfae3ab9cdde37e77e33236c7d47a1a57"
+      },
+      {
+        "name": "BlueShift_SH050.zip.019",
+        "bytes": 16777216,
+        "sha256": "5e7d43f3f5cbc1971e043e0426c48e2f8080b489fa50c0195783054ae8f3715c"
+      },
+      {
+        "name": "BlueShift_SH050.zip.020",
+        "bytes": 16777216,
+        "sha256": "16addc06dec8c054aed2b297bd4b7abec6601ed1eadae283a25754b0431abcc6"
+      },
+      {
+        "name": "BlueShift_SH050.zip.021",
+        "bytes": 16777216,
+        "sha256": "a928b3d8903ab8b013bd75f1d0f6baf21f8b5c97e040c051f2a895f703f4252d"
+      },
+      {
+        "name": "BlueShift_SH050.zip.022",
+        "bytes": 16777216,
+        "sha256": "97280cbe5cce7ffe7d182a4c3303be6a7789f22ff765305134916b07de8987a2"
+      },
+      {
+        "name": "BlueShift_SH050.zip.023",
+        "bytes": 16777216,
+        "sha256": "07ddfa57cd6b5914e7e82a118341dfa2a503abdfd247c15bb7f9005f615dc848"
+      },
+      {
+        "name": "BlueShift_SH050.zip.024",
+        "bytes": 16777216,
+        "sha256": "aacd7179ad698b8e35580ed4b270fa840ad7362d7d10e630b74e38715f83f93a"
+      },
+      {
+        "name": "BlueShift_SH050.zip.025",
+        "bytes": 16777216,
+        "sha256": "68f3327b34e1b8c95fa209db47d155412e1bb20ef9a4dccda158738f17171cea"
+      },
+      {
+        "name": "BlueShift_SH050.zip.026",
+        "bytes": 16777216,
+        "sha256": "e78e6e16df5016da3bedbcec1ec0f0a7e5f9bf43e8c74f80c39837a9955439db"
+      },
+      {
+        "name": "BlueShift_SH050.zip.027",
+        "bytes": 16777216,
+        "sha256": "8d42535630b7ebdc611a13995d13524cec84ff1cfda295406c6114a997c014ba"
+      },
+      {
+        "name": "BlueShift_SH050.zip.028",
+        "bytes": 16777216,
+        "sha256": "e9c45f38734aacbf1789236a3493d54212db27345a5782c6ed06043f16fe0bf1"
+      },
+      {
+        "name": "BlueShift_SH050.zip.029",
+        "bytes": 16777216,
+        "sha256": "594c8744a7aeac07b03d0fee6c415f1bd1e98fe6257272920eaa0c8e930f7fea"
+      },
+      {
+        "name": "BlueShift_SH050.zip.030",
+        "bytes": 16777216,
+        "sha256": "63f4e9260269cd38424e815351fa68f37c0b98dbd8280f67b63d9f448882a851"
+      },
+      {
+        "name": "BlueShift_SH050.zip.031",
+        "bytes": 16777216,
+        "sha256": "d37253c1a421755c865b61c4cbf4a072eb42f7558ce79017cccd3f916376e675"
+      },
+      {
+        "name": "BlueShift_SH050.zip.032",
+        "bytes": 16777216,
+        "sha256": "38831b97b0b48863c539f417a7f9ae277cc94dc04cd6ca8fefc12e386e515d51"
+      },
+      {
+        "name": "BlueShift_SH050.zip.033",
+        "bytes": 16777216,
+        "sha256": "44a157cedac7c6c7e262e9363da484e5ac6248c51f75eb086f666b027426461c"
+      },
+      {
+        "name": "BlueShift_SH050.zip.034",
+        "bytes": 16777216,
+        "sha256": "4ad50a1924aa63dc1d315dce359530284124ee779282922d958784cd10c4f295"
+      },
+      {
+        "name": "BlueShift_SH050.zip.035",
+        "bytes": 16777216,
+        "sha256": "2dbd55aeb4250eef805959afd7e4cff0b5b2c9acae9bde95e1ea13860c9fc299"
+      },
+      {
+        "name": "BlueShift_SH050.zip.036",
+        "bytes": 16777216,
+        "sha256": "238614a93e4a407fab0bb9ac5f77383d2fb98516fa2690f41df8c830f6f7becd"
+      },
+      {
+        "name": "BlueShift_SH050.zip.037",
+        "bytes": 16777216,
+        "sha256": "30aa72a39102c08c7b2c88790ed2c58c941046fd38671c14306dc435c5d11915"
+      },
+      {
+        "name": "BlueShift_SH050.zip.038",
+        "bytes": 16777216,
+        "sha256": "1ef4568be670a6dbf5f98455adde00801480a48ada2784bfdaea93af4625f820"
+      },
+      {
+        "name": "BlueShift_SH050.zip.039",
+        "bytes": 16777216,
+        "sha256": "7511c3a5e863c9cf5f8a88a5303dd9c7612880f7d809590480a89fb4863700f8"
+      },
+      {
+        "name": "BlueShift_SH050.zip.040",
+        "bytes": 16777216,
+        "sha256": "2db379b7c188e647c2f023532cd87496a0d2ac70aa31871acc9639dd69c23b70"
+      },
+      {
+        "name": "BlueShift_SH050.zip.041",
+        "bytes": 16777216,
+        "sha256": "c1cdc1cfac0662eca25c2585a5fdadd51e2b183c1c9b9f1d7852dc355794476f"
+      },
+      {
+        "name": "BlueShift_SH050.zip.042",
+        "bytes": 16777216,
+        "sha256": "4b8d894d6ec4b8f03daced730d0040d8e4f7f1ae60a8b629f236e28bb8cf8b87"
+      },
+      {
+        "name": "BlueShift_SH050.zip.043",
+        "bytes": 16777216,
+        "sha256": "2bd66e6753f2c683ce6867228f2ecd5ec913946aa60a40af0e9bd87dab907389"
+      },
+      {
+        "name": "BlueShift_SH050.zip.044",
+        "bytes": 16777216,
+        "sha256": "f0b3372950fc17e4ee0ad6772eab6cb8a1cc3bac019622e459e0ef551190e844"
+      },
+      {
+        "name": "BlueShift_SH050.zip.045",
+        "bytes": 16777216,
+        "sha256": "62cda30a91c2b41277e2a66b3b7a9ccfea7eb732613c7d617ff06c912b8d3926"
+      },
+      {
+        "name": "BlueShift_SH050.zip.046",
+        "bytes": 16777216,
+        "sha256": "75e71c7b4ff34705bad668c20a72098c07978a2cc4c844e16f81a565e566d76b"
+      },
+      {
+        "name": "BlueShift_SH050.zip.047",
+        "bytes": 16777216,
+        "sha256": "55512848b7fb65e41168254522f1ab1fdaa0d1273aa118e778350a3633c9dbb4"
+      },
+      {
+        "name": "BlueShift_SH050.zip.048",
+        "bytes": 16777216,
+        "sha256": "dcefb5b3432c2f3becfdc870ea86e997b005d9e9cbfc57a0919e409b2b083a09"
+      },
+      {
+        "name": "BlueShift_SH050.zip.049",
+        "bytes": 16777216,
+        "sha256": "14a6acd1456c03b90d0373fc1f92ba9da365a5144dcf999f739669cef263241a"
+      },
+      {
+        "name": "BlueShift_SH050.zip.050",
+        "bytes": 16777216,
+        "sha256": "0051b5d90b551500b90dd152a8d959e99dcfcd95a8b806a5c0da73b21605ce46"
+      },
+      {
+        "name": "BlueShift_SH050.zip.051",
+        "bytes": 16777216,
+        "sha256": "4f2ee91fdee0f65765ab37ab70772e835d7a033ef9e09749dfe3b5d1573a6ef9"
+      },
+      {
+        "name": "BlueShift_SH050.zip.052",
+        "bytes": 16777216,
+        "sha256": "0262ac7d9d19b0640ccf8e82d3d5513fb5adc26eb6d2ea9420b43f2c5072c5c2"
+      },
+      {
+        "name": "BlueShift_SH050.zip.053",
+        "bytes": 16777216,
+        "sha256": "2fc541925ace7a443581cd73f2d49029c336ba4969d1f906b7e77794a2a25627"
+      },
+      {
+        "name": "BlueShift_SH050.zip.054",
+        "bytes": 16777216,
+        "sha256": "db722a9d507fed1e911bbdb72117d65c09dee446cb43fbb3ba1e0e5baf5ca23b"
+      },
+      {
+        "name": "BlueShift_SH050.zip.055",
+        "bytes": 16777216,
+        "sha256": "730a5f79605602fe314d37146387872c821ee5e69df49360987295ffd8f7e78f"
+      },
+      {
+        "name": "BlueShift_SH050.zip.056",
+        "bytes": 16777216,
+        "sha256": "2880bdbc953105977ed3a974a94fe86f9af9c74a9432076a6f3f1e28f3bdacfb"
+      },
+      {
+        "name": "BlueShift_SH050.zip.057",
+        "bytes": 16777216,
+        "sha256": "363eeb35307e6b380c5fc8f9eee898c02fd6fe7840dfd97cc2438be04fa7c360"
+      },
+      {
+        "name": "BlueShift_SH050.zip.058",
+        "bytes": 16777216,
+        "sha256": "1713b1ba15630033c0bfc5313e1b431c225787e8484a9b2769da879ee63e37ec"
+      },
+      {
+        "name": "BlueShift_SH050.zip.059",
+        "bytes": 16777216,
+        "sha256": "7ff86c673e8b3f6b5b4f55b8d743cbc80cc4fb53fbc3772d29b257fb6bab12ec"
+      },
+      {
+        "name": "BlueShift_SH050.zip.060",
+        "bytes": 16777216,
+        "sha256": "441aebfcb78de0039aa73da15a0ced0c9aa0fd1d9bf7329856c9a6c1a4ee7ba0"
+      },
+      {
+        "name": "BlueShift_SH050.zip.061",
+        "bytes": 16777216,
+        "sha256": "303c887fdc6579e1ee882a5b257656517cdd4329944410075e7cabdc401ab5fc"
+      },
+      {
+        "name": "BlueShift_SH050.zip.062",
+        "bytes": 16777216,
+        "sha256": "3f6a9209d4b3a8fd80d6926f640743f201421ba4aa8125c19b32153cabd6540d"
+      },
+      {
+        "name": "BlueShift_SH050.zip.063",
+        "bytes": 16777216,
+        "sha256": "ec9fad66c03015286c733f98f9102707cb293ef86539d6a9a90e712fda1256f4"
+      },
+      {
+        "name": "BlueShift_SH050.zip.064",
+        "bytes": 16777216,
+        "sha256": "31d2b08d2715058d00b051518af86c484def0cce8035544d7846508d938aeb33"
+      },
+      {
+        "name": "BlueShift_SH050.zip.065",
+        "bytes": 16777216,
+        "sha256": "d67be56693954d86ae024316369e5d6a8ac4462ba75526b39082dbc16f9b1ff3"
+      },
+      {
+        "name": "BlueShift_SH050.zip.066",
+        "bytes": 16777216,
+        "sha256": "fd9954a3a2ecbba752cdf49bec8ac4728ec76916f227da2fa5d426568cbc7789"
+      },
+      {
+        "name": "BlueShift_SH050.zip.067",
+        "bytes": 16777216,
+        "sha256": "cd31f05951be2f4b86583f2e34847baa908a79f08187bbea7b3d564a8a481c75"
+      },
+      {
+        "name": "BlueShift_SH050.zip.068",
+        "bytes": 16777216,
+        "sha256": "70f8530a5bed98c0fd07ffa6a5820e677546df6a9eb18d71c06ca3174f45cf04"
+      },
+      {
+        "name": "BlueShift_SH050.zip.069",
+        "bytes": 16777216,
+        "sha256": "eb89a54b629cf5ac809f58aa841656068e870481eda213735840e6406ce13fd9"
+      },
+      {
+        "name": "BlueShift_SH050.zip.070",
+        "bytes": 16777216,
+        "sha256": "d0d844a9df694ce3d09b5a10f624460bc3522b9470f52dfb2b820cd99d150246"
+      },
+      {
+        "name": "BlueShift_SH050.zip.071",
+        "bytes": 16777216,
+        "sha256": "2a166934ba968ce6f57454b0aa209bbdd745a29db5b7575b2ab9e0336f3c81bb"
+      },
+      {
+        "name": "BlueShift_SH050.zip.072",
+        "bytes": 16777216,
+        "sha256": "f2adc5ad1d1f083b5f76028c1ffb6b99ec65b1926722c3de560f74aceb9d2aa6"
+      },
+      {
+        "name": "BlueShift_SH050.zip.073",
+        "bytes": 16777216,
+        "sha256": "ed6b9cf2f0899b6a2e62dc53066c18f1c740fc4b055f93ef16f2ec806d2dca2c"
+      },
+      {
+        "name": "BlueShift_SH050.zip.074",
+        "bytes": 16777216,
+        "sha256": "d3cd8e0528212d00b683eae8362c4a46aeeb173359a9e716549cdd4afd35f496"
+      },
+      {
+        "name": "BlueShift_SH050.zip.075",
+        "bytes": 16777216,
+        "sha256": "4d13ef9f2824a0e3874a708cca9f849c9fa4d813f2017e4b1cf22f9ccd8435b2"
+      },
+      {
+        "name": "BlueShift_SH050.zip.076",
+        "bytes": 16777216,
+        "sha256": "0a95a81ad74591fc2a06d3a8cfad57e32404b005037b579c28c1d4b217bd6bae"
+      },
+      {
+        "name": "BlueShift_SH050.zip.077",
+        "bytes": 16777216,
+        "sha256": "778529d79ca37f0dec92189f6a5b77a2cc2496b0399f96b2737dfe843cc50be6"
+      },
+      {
+        "name": "BlueShift_SH050.zip.078",
+        "bytes": 16777216,
+        "sha256": "a63e87a8cc995eb44156b5ca683b75cf65055645fafdf4c342996c5f5dfeeae3"
+      },
+      {
+        "name": "BlueShift_SH050.zip.079",
+        "bytes": 16777216,
+        "sha256": "ec9e21df9f6681489ef4956da343bb694a86edd81841e0c1fbbd87d1e28ba771"
+      },
+      {
+        "name": "BlueShift_SH050.zip.080",
+        "bytes": 16777216,
+        "sha256": "b6af6beea86fe279a1468137807e04c96768f38ff8aeececc6fc91a1f8b3a40d"
+      },
+      {
+        "name": "BlueShift_SH050.zip.081",
+        "bytes": 16777216,
+        "sha256": "29869f134210fa9feb2e17b57b92ed18f0b379fe800d66b5546fcf23cd1a6f5f"
+      },
+      {
+        "name": "BlueShift_SH050.zip.082",
+        "bytes": 16777216,
+        "sha256": "702bd636c75315d344a5f8bc81b280290aeb2ae859e1451647254d6f49fa9704"
+      },
+      {
+        "name": "BlueShift_SH050.zip.083",
+        "bytes": 16777216,
+        "sha256": "45b922adfd374a7c88593049b19954cefe8873e59a111d3738a8ae7addd7a91c"
+      },
+      {
+        "name": "BlueShift_SH050.zip.084",
+        "bytes": 16777216,
+        "sha256": "212c41289b9e8f261025e544c4f482e14e7d6d449308a832ad86dc504efdc91a"
+      },
+      {
+        "name": "BlueShift_SH050.zip.085",
+        "bytes": 16777216,
+        "sha256": "d360b5ad6211cb45a13e0ccea0401564a865134c94e720f852f80a83403dab0c"
+      },
+      {
+        "name": "BlueShift_SH050.zip.086",
+        "bytes": 16777216,
+        "sha256": "c7a6c0b301dc21187cf904a25c339dab48ec71d261ab41ad8f72b284b1915870"
+      },
+      {
+        "name": "BlueShift_SH050.zip.087",
+        "bytes": 16777216,
+        "sha256": "be7d9782a7440c1818cd973cf1f182ec9b3e00070180f4a4f1b3efc678d28548"
+      },
+      {
+        "name": "BlueShift_SH050.zip.088",
+        "bytes": 16777216,
+        "sha256": "89ed13ba054140cf49426569f08d839ef32dc68cacb93869b3990c8459af653d"
+      },
+      {
+        "name": "BlueShift_SH050.zip.089",
+        "bytes": 16777216,
+        "sha256": "e4df88ae1612f19adaf4b4bacb7da06b0a18a9d734d12768ab8ea954af6adcc7"
+      },
+      {
+        "name": "BlueShift_SH050.zip.090",
+        "bytes": 16777216,
+        "sha256": "a2ec4f863bd194f29bb062f5396b29adfbf73bf29962aed3a36af9e767582149"
+      },
+      {
+        "name": "BlueShift_SH050.zip.091",
+        "bytes": 16777216,
+        "sha256": "426be5554c76910dcdc9445f1f9653178fa3546fb628564f1dbf33c1551ca43b"
+      },
+      {
+        "name": "BlueShift_SH050.zip.092",
+        "bytes": 16777216,
+        "sha256": "4c5e10f3bcd4f4cf45edc654fa31d42c297f49a7d57d53b52e463351899094bc"
+      },
+      {
+        "name": "BlueShift_SH050.zip.093",
+        "bytes": 16777216,
+        "sha256": "d59a62f03be12aab0430957a6c6753aa0e4777dbdaef0329e7b3a956c1d0c2ff"
+      },
+      {
+        "name": "BlueShift_SH050.zip.094",
+        "bytes": 2872263,
+        "sha256": "88a41104f1399a0e162b0270e8653836aa9664090cbfa09841bfcf6a85199fd1"
+      }
+    ],
+    "sha256": "89e94366b4dae46e4ba5dc7990d9aedc0d6c7809ee78b96b38899bee8a47119f",
+    "files": 240
+  },
+  {
+    "name": "BlueShift_SH060.zip",
+    "bytes": 1811065552,
+    "parts": [
+      {
+        "name": "BlueShift_SH060.zip.001",
+        "bytes": 16777216,
+        "sha256": "9cdb63bb7c859b7a0fb8038e0d359ae897ed76a37113874775b93e10b4924730"
+      },
+      {
+        "name": "BlueShift_SH060.zip.002",
+        "bytes": 16777216,
+        "sha256": "c33acb8cda7732163e561b5957eb5ed7bfe1895498ea52fbd526fd9258c38c9d"
+      },
+      {
+        "name": "BlueShift_SH060.zip.003",
+        "bytes": 16777216,
+        "sha256": "af242c268ae3ef0913285795dd7eaf5d721f7c8037a707e16eab954306016883"
+      },
+      {
+        "name": "BlueShift_SH060.zip.004",
+        "bytes": 16777216,
+        "sha256": "ac6116706b2227cc4111d366779d5ac4b436f6b1512b7422dbe712f4129a0c18"
+      },
+      {
+        "name": "BlueShift_SH060.zip.005",
+        "bytes": 16777216,
+        "sha256": "796cf1258ef0ac0817cae0695225de0ce2707bcc0a6f40735e622b5cb70273fc"
+      },
+      {
+        "name": "BlueShift_SH060.zip.006",
+        "bytes": 16777216,
+        "sha256": "c5d67c3c5009264a9a01ee15bdb89c1edc90dcd21d3b1a8042fb2a4386d8fb1a"
+      },
+      {
+        "name": "BlueShift_SH060.zip.007",
+        "bytes": 16777216,
+        "sha256": "a319a6166ca9e3062d87c7a15cd7dfa58bb0734addca559663e6375983d57dd7"
+      },
+      {
+        "name": "BlueShift_SH060.zip.008",
+        "bytes": 16777216,
+        "sha256": "886f8b26c3d0c973784ad218cd07bbe7f5885addddbcb7974d331e393ba5fe5d"
+      },
+      {
+        "name": "BlueShift_SH060.zip.009",
+        "bytes": 16777216,
+        "sha256": "502eb6ed0d2e7c7a9514f8214d03f32105578e243e1547842d212ded9f1be86d"
+      },
+      {
+        "name": "BlueShift_SH060.zip.010",
+        "bytes": 16777216,
+        "sha256": "50993d58f8d9984f30c05479b50f5cca1db5b22f909a7973420a7bf62c4f34c6"
+      },
+      {
+        "name": "BlueShift_SH060.zip.011",
+        "bytes": 16777216,
+        "sha256": "f9ff3a5dc67cba3c6fcb0d7bfaea93148db35ecc957fbcb22c4193cb7efaf728"
+      },
+      {
+        "name": "BlueShift_SH060.zip.012",
+        "bytes": 16777216,
+        "sha256": "2ea2287f802d0fe3f8434be0a9cf6f1f0f45eea8ad56be4fc2139aa1d03ff46b"
+      },
+      {
+        "name": "BlueShift_SH060.zip.013",
+        "bytes": 16777216,
+        "sha256": "53003e1d0967a1faf410b5fe6cddb430fd52539fcd44bb2f34375d295710f5db"
+      },
+      {
+        "name": "BlueShift_SH060.zip.014",
+        "bytes": 16777216,
+        "sha256": "c7cee46be991e78af34f355cfb1118b3276eb0e193c0cbcc4da87085c6251ceb"
+      },
+      {
+        "name": "BlueShift_SH060.zip.015",
+        "bytes": 16777216,
+        "sha256": "0bdd716031ed43d1e1cd2520f1d9ecf707a060c550ff15d4e047cca7a8e85427"
+      },
+      {
+        "name": "BlueShift_SH060.zip.016",
+        "bytes": 16777216,
+        "sha256": "d38746e5746919009f1fbe90c2e2eb7809e0ea2ccc0311d171d7b602dd560fa7"
+      },
+      {
+        "name": "BlueShift_SH060.zip.017",
+        "bytes": 16777216,
+        "sha256": "0e24ab87e2a1425fc45f65800e745cad5af595ca96f8f237db01f450ee13e02f"
+      },
+      {
+        "name": "BlueShift_SH060.zip.018",
+        "bytes": 16777216,
+        "sha256": "9ddcbcb455496d9e121e26deb196307ce9c4747b5c536e72bd226680dbe90e06"
+      },
+      {
+        "name": "BlueShift_SH060.zip.019",
+        "bytes": 16777216,
+        "sha256": "70a9ada7c50edcddfbdbba9b5cdbcd2a6fb71484b075651ebe1b56ec20f5ba65"
+      },
+      {
+        "name": "BlueShift_SH060.zip.020",
+        "bytes": 16777216,
+        "sha256": "aedd9ec2af0078e853179ec13ef1a1f234e3dbe6f55bc2bdb9ef22f1e4f1722a"
+      },
+      {
+        "name": "BlueShift_SH060.zip.021",
+        "bytes": 16777216,
+        "sha256": "94bedb4f7c8762c28de44ee73891885b67be008d0a52188f03eb05f2699018e7"
+      },
+      {
+        "name": "BlueShift_SH060.zip.022",
+        "bytes": 16777216,
+        "sha256": "e41be1715edf52eced5d2c889630b30522f448b0d3f21482d01c072c05008ad1"
+      },
+      {
+        "name": "BlueShift_SH060.zip.023",
+        "bytes": 16777216,
+        "sha256": "a4973faf7b65104dc2d4a974a41f7c9cb70962368905942cdebfb669ee279959"
+      },
+      {
+        "name": "BlueShift_SH060.zip.024",
+        "bytes": 16777216,
+        "sha256": "2d8f2670b24c3427d1ca3f83bb825e914014c4b6751ef6b34e94ae78c4696e19"
+      },
+      {
+        "name": "BlueShift_SH060.zip.025",
+        "bytes": 16777216,
+        "sha256": "74af9d19f0b8748e9ba4dbaa74534d8452b732a75466ec13a16b2d803dc41427"
+      },
+      {
+        "name": "BlueShift_SH060.zip.026",
+        "bytes": 16777216,
+        "sha256": "4ec12dfbdfa722612e487ede80709c830b927368083560ed927ff9c0e932751e"
+      },
+      {
+        "name": "BlueShift_SH060.zip.027",
+        "bytes": 16777216,
+        "sha256": "f37d2da4bf77de83d17c947ced6b844c434aca7ce6413b127f599695975d5c0c"
+      },
+      {
+        "name": "BlueShift_SH060.zip.028",
+        "bytes": 16777216,
+        "sha256": "12a20af98ef1d4faf8fcfcf51283cbd2c73e7529b4c21dff7d08493751503d48"
+      },
+      {
+        "name": "BlueShift_SH060.zip.029",
+        "bytes": 16777216,
+        "sha256": "65095127614eb84e74b6259d795ad09f207111bd10372f53b3efdeda3f3a7d91"
+      },
+      {
+        "name": "BlueShift_SH060.zip.030",
+        "bytes": 16777216,
+        "sha256": "deecf52631ff333581a4575d1e3d4118ac3463bd36aa4d8b6048c2fc69a1c7f5"
+      },
+      {
+        "name": "BlueShift_SH060.zip.031",
+        "bytes": 16777216,
+        "sha256": "f9bf64dc3806f9fc7a24d93f2dbccf654562206f96dddcf8536622d3c7b4a5af"
+      },
+      {
+        "name": "BlueShift_SH060.zip.032",
+        "bytes": 16777216,
+        "sha256": "09c4c158560d80bfd57e65659e0786312cb3a60f75324eb4e3c88e61fa2f64e2"
+      },
+      {
+        "name": "BlueShift_SH060.zip.033",
+        "bytes": 16777216,
+        "sha256": "b44ce266bec411b517c0ad333e606477a3a991cccabdae89ff13590a27646768"
+      },
+      {
+        "name": "BlueShift_SH060.zip.034",
+        "bytes": 16777216,
+        "sha256": "39ffde2aff42edc28de6de26899b954f2f4812bdddffd1f18e84e22ff214f624"
+      },
+      {
+        "name": "BlueShift_SH060.zip.035",
+        "bytes": 16777216,
+        "sha256": "d824cad00569c9fee314f325463147c8aba3ec897bbf26e039ecba268a0eddbc"
+      },
+      {
+        "name": "BlueShift_SH060.zip.036",
+        "bytes": 16777216,
+        "sha256": "aeea37ecbf11c65d1bf43651c8fb482d5574133c089796cea5be56643706abe3"
+      },
+      {
+        "name": "BlueShift_SH060.zip.037",
+        "bytes": 16777216,
+        "sha256": "9a92b3707d4c672d9920b396072e71be19905dbc24df8beb2ab6ecbff2567c55"
+      },
+      {
+        "name": "BlueShift_SH060.zip.038",
+        "bytes": 16777216,
+        "sha256": "6231cebe7f063f9788ce2014f6096feb950f72f5c3301b89e4bda3d5869cc7ff"
+      },
+      {
+        "name": "BlueShift_SH060.zip.039",
+        "bytes": 16777216,
+        "sha256": "ab27d89ec090c5d41477a0b0d82dd8402924096ea028fdc39342945abc25b9ed"
+      },
+      {
+        "name": "BlueShift_SH060.zip.040",
+        "bytes": 16777216,
+        "sha256": "696270e1d65a9282b1ed61d21fe1beb9b86063060041928847a7d55c775bbdc7"
+      },
+      {
+        "name": "BlueShift_SH060.zip.041",
+        "bytes": 16777216,
+        "sha256": "0c95a348d467a891b0e10df21347e3816a3250dd4731e58bb34705dedd63a823"
+      },
+      {
+        "name": "BlueShift_SH060.zip.042",
+        "bytes": 16777216,
+        "sha256": "61668dc1a28653ff866ddd7a9747531c8b2f642004fe06218dbd729175b83f4f"
+      },
+      {
+        "name": "BlueShift_SH060.zip.043",
+        "bytes": 16777216,
+        "sha256": "639a46f406db9b26eb5badb76dee30a028d5407a04a10fc4fac08720c2486559"
+      },
+      {
+        "name": "BlueShift_SH060.zip.044",
+        "bytes": 16777216,
+        "sha256": "ac9fc2dcc461d1c0c8973ae7030273b20a5bedc527dc059ff0392eb94574c8a8"
+      },
+      {
+        "name": "BlueShift_SH060.zip.045",
+        "bytes": 16777216,
+        "sha256": "eff6744ad7c9d5c819b3dbab4618dececde4e8cbb12cbccd103e2f15f04905cf"
+      },
+      {
+        "name": "BlueShift_SH060.zip.046",
+        "bytes": 16777216,
+        "sha256": "6ae3bf4199b59f61e59e382be92d4cf4028b09599b5af353569522bc58c0391c"
+      },
+      {
+        "name": "BlueShift_SH060.zip.047",
+        "bytes": 16777216,
+        "sha256": "55bf59f4a4447b4759a34adaddddb4f68548e4e9ac88b7ec94e0fb9bda955877"
+      },
+      {
+        "name": "BlueShift_SH060.zip.048",
+        "bytes": 16777216,
+        "sha256": "9bd8888a3b72521128892dab14bd8092a738433f9a436350d5d7416c6ca4e924"
+      },
+      {
+        "name": "BlueShift_SH060.zip.049",
+        "bytes": 16777216,
+        "sha256": "2679437d2d710e1e8d0fa79508e3f2b255c97788fcad68c163840763ea57c943"
+      },
+      {
+        "name": "BlueShift_SH060.zip.050",
+        "bytes": 16777216,
+        "sha256": "5249ce9c695f88f540fbe3039478564c47b0fed430ef0d7db98e93c4a4a99b54"
+      },
+      {
+        "name": "BlueShift_SH060.zip.051",
+        "bytes": 16777216,
+        "sha256": "c1c96a5d6a93cc462403cd64c4a6747c48b152f83e91b353a36daec2d3931581"
+      },
+      {
+        "name": "BlueShift_SH060.zip.052",
+        "bytes": 16777216,
+        "sha256": "fe61655e2d80f62bbb6466d211a8ddc133b905975ca953a300166b27ad00e5cf"
+      },
+      {
+        "name": "BlueShift_SH060.zip.053",
+        "bytes": 16777216,
+        "sha256": "842038a079ad4f38f79eadf68ed7e6ad56376ffffc5d84a8b276ef1dc166e889"
+      },
+      {
+        "name": "BlueShift_SH060.zip.054",
+        "bytes": 16777216,
+        "sha256": "ff87db48dc7601ec89e37620971877a8a6377653ca4f11d974d848a133f4885f"
+      },
+      {
+        "name": "BlueShift_SH060.zip.055",
+        "bytes": 16777216,
+        "sha256": "86b48876d2e782c84583de7ad21c40a1fa1ce205a482b6580d7fd7b7f61660cc"
+      },
+      {
+        "name": "BlueShift_SH060.zip.056",
+        "bytes": 16777216,
+        "sha256": "3515219e967ef45972bcf9fefe27a3078f59eff4334cd45e30bcb0876a4daebe"
+      },
+      {
+        "name": "BlueShift_SH060.zip.057",
+        "bytes": 16777216,
+        "sha256": "5abe42adad1deb7d3361cc63920179300098935674e2a345d1aecbb25188b722"
+      },
+      {
+        "name": "BlueShift_SH060.zip.058",
+        "bytes": 16777216,
+        "sha256": "a23e7a7f351df6db2f8e3e5ff1a3982d7891c3331f0b101ba08d755e4bfc70bf"
+      },
+      {
+        "name": "BlueShift_SH060.zip.059",
+        "bytes": 16777216,
+        "sha256": "a6295e967e355f0953f519acf53fe7b246da638627dbbb8cd7eac077a126e96e"
+      },
+      {
+        "name": "BlueShift_SH060.zip.060",
+        "bytes": 16777216,
+        "sha256": "3ff197cef75beac0bce1617e32fbcd4d07f2cf8d3350a16c3386b2747df43b5d"
+      },
+      {
+        "name": "BlueShift_SH060.zip.061",
+        "bytes": 16777216,
+        "sha256": "57dba8cb24ba35a891fbb9241b816aca28b678238155ca536ee1d3b39026538b"
+      },
+      {
+        "name": "BlueShift_SH060.zip.062",
+        "bytes": 16777216,
+        "sha256": "75ca63b6f260b08e268566374a4fb45947f0805669928fdd4ebfe7cad4b55665"
+      },
+      {
+        "name": "BlueShift_SH060.zip.063",
+        "bytes": 16777216,
+        "sha256": "01c1247e604e08c94fcb9de46e7e07934dfc46c7803bef99e915b53aa168df51"
+      },
+      {
+        "name": "BlueShift_SH060.zip.064",
+        "bytes": 16777216,
+        "sha256": "aa5fc541f833550c74732a3728d83ee86a98718fee60186ee87d63805142667a"
+      },
+      {
+        "name": "BlueShift_SH060.zip.065",
+        "bytes": 16777216,
+        "sha256": "f3c5cd05ccd76239446e80a1ae0a1efeaecf41fa4c307a00ac6d3fd3bc60813f"
+      },
+      {
+        "name": "BlueShift_SH060.zip.066",
+        "bytes": 16777216,
+        "sha256": "7cf3e083772161134dedfb267df2cec52f72f44160bd834943a41e8d4d20a677"
+      },
+      {
+        "name": "BlueShift_SH060.zip.067",
+        "bytes": 16777216,
+        "sha256": "5e3af17d08eac40ff3dd96b60d0d825a9ac2b56ce1a5a5a96cdec6b77e30de3f"
+      },
+      {
+        "name": "BlueShift_SH060.zip.068",
+        "bytes": 16777216,
+        "sha256": "7932cd6c6c3e25820ab7388c3760b32a3971377703ac967396ef582e04271103"
+      },
+      {
+        "name": "BlueShift_SH060.zip.069",
+        "bytes": 16777216,
+        "sha256": "8c6f800e5fa4416ce8b335a2fa193a1b94e46ab8589b6414d2549f68cad8bb69"
+      },
+      {
+        "name": "BlueShift_SH060.zip.070",
+        "bytes": 16777216,
+        "sha256": "d8a5cad1622223d52ee43c01846d7549e36891ef5697c32aa1a63ffc42e55ab3"
+      },
+      {
+        "name": "BlueShift_SH060.zip.071",
+        "bytes": 16777216,
+        "sha256": "def192b343847afb3177846a7f791705350e2de742618992a5c3dd04c0ac3c45"
+      },
+      {
+        "name": "BlueShift_SH060.zip.072",
+        "bytes": 16777216,
+        "sha256": "1ed76d4565a46be7adbd950debc61f6d1de37976f7606fad40cb2e00a04fe8dc"
+      },
+      {
+        "name": "BlueShift_SH060.zip.073",
+        "bytes": 16777216,
+        "sha256": "13d1967a8d09b60d5b460f65f99306e484b290835e8bbfc91f02e7fe5f2df622"
+      },
+      {
+        "name": "BlueShift_SH060.zip.074",
+        "bytes": 16777216,
+        "sha256": "3b11a967f421dd3f63b61215381b757c07e2cad0b8cf7bbabd56396421b21bcc"
+      },
+      {
+        "name": "BlueShift_SH060.zip.075",
+        "bytes": 16777216,
+        "sha256": "27da6fe050213133cdc870d47a82775230b834eb54d7797407bc5007435fc3e7"
+      },
+      {
+        "name": "BlueShift_SH060.zip.076",
+        "bytes": 16777216,
+        "sha256": "f10598f5b4b6d60aa0094e74a3ffecad291b6d53bd276b99a86d54fcb62fc76b"
+      },
+      {
+        "name": "BlueShift_SH060.zip.077",
+        "bytes": 16777216,
+        "sha256": "cbf0df6cf1d9d994db0efda3749669d22c325110fa038b71f1e7d3899977ecb6"
+      },
+      {
+        "name": "BlueShift_SH060.zip.078",
+        "bytes": 16777216,
+        "sha256": "cfda3620fb2264dddc329f6734c9e8148b3cb2f4b302df8d2dc613e4c383f8ec"
+      },
+      {
+        "name": "BlueShift_SH060.zip.079",
+        "bytes": 16777216,
+        "sha256": "3f0e45ffcbabe8b56ee270f9f56c042bd5a1e7b50e709c0cb479239b0207cd85"
+      },
+      {
+        "name": "BlueShift_SH060.zip.080",
+        "bytes": 16777216,
+        "sha256": "b435bb471cd6d296d17ea783f2e90132ca4db1faab123de961a7bb34d815d041"
+      },
+      {
+        "name": "BlueShift_SH060.zip.081",
+        "bytes": 16777216,
+        "sha256": "ca6ea0e3ec4c24f5433f6b4c00f8b7e78a54abbeb2d163fb1673955a030450ff"
+      },
+      {
+        "name": "BlueShift_SH060.zip.082",
+        "bytes": 16777216,
+        "sha256": "5307ff2033ff123f15f620c659123418180706798839537549251972709acb34"
+      },
+      {
+        "name": "BlueShift_SH060.zip.083",
+        "bytes": 16777216,
+        "sha256": "f331de04e7e7f6330f5a74bf57e725e0d445506ad9d0bafeabb0e8d8ad84d29c"
+      },
+      {
+        "name": "BlueShift_SH060.zip.084",
+        "bytes": 16777216,
+        "sha256": "f5d1f07a1dd9b7ce96385db010254bab9a84b79260f1ddc51bf8fdb759545ad4"
+      },
+      {
+        "name": "BlueShift_SH060.zip.085",
+        "bytes": 16777216,
+        "sha256": "a5630e2e0dcdfe3500d11d3692c54eb11cf7384a30149c86532167a79b3fb9cb"
+      },
+      {
+        "name": "BlueShift_SH060.zip.086",
+        "bytes": 16777216,
+        "sha256": "dd2ab6da8b9c031b2f3e20631160450416de974aab7dd745658e3d760b5f55ca"
+      },
+      {
+        "name": "BlueShift_SH060.zip.087",
+        "bytes": 16777216,
+        "sha256": "3ba250b005aeaf48a9a354f488ca6ebe03f803a2de495e40d28f8ca9b1b485ef"
+      },
+      {
+        "name": "BlueShift_SH060.zip.088",
+        "bytes": 16777216,
+        "sha256": "302985f693a65028032826699bb9120f5ac6bb3bfa54e2bb6f8a10591262171e"
+      },
+      {
+        "name": "BlueShift_SH060.zip.089",
+        "bytes": 16777216,
+        "sha256": "3ed88ed53aecf560c1e0b9c3b5eb7b3c8eaefc8eb71dd3a779ad4f41f116d037"
+      },
+      {
+        "name": "BlueShift_SH060.zip.090",
+        "bytes": 16777216,
+        "sha256": "18769448ef7b3585110164de7e1af92ec621b56a60dd894c09876a5ce4de25b3"
+      },
+      {
+        "name": "BlueShift_SH060.zip.091",
+        "bytes": 16777216,
+        "sha256": "2d08d7325260092cfdd76cbe16ccfc0820929b2b6649f93426eb8710fca4e6c8"
+      },
+      {
+        "name": "BlueShift_SH060.zip.092",
+        "bytes": 16777216,
+        "sha256": "46c479db23e2c386f5b160584f1ea71ee5fe1d32a4d7efef93bdfc1b9102e5fb"
+      },
+      {
+        "name": "BlueShift_SH060.zip.093",
+        "bytes": 16777216,
+        "sha256": "49d86a31d10e7bfede4c4e0b8e576a2d1ccf370f4a9d33e19b7d4ee012beeb65"
+      },
+      {
+        "name": "BlueShift_SH060.zip.094",
+        "bytes": 16777216,
+        "sha256": "47d17ac70b38e73e2f60a5ec9753ab1c47eab6c904a7e3817e41515c70bddf67"
+      },
+      {
+        "name": "BlueShift_SH060.zip.095",
+        "bytes": 16777216,
+        "sha256": "70933992cffd8778b4fc32c9e0e3e87fa00bbf1252695374774923560adb0fd3"
+      },
+      {
+        "name": "BlueShift_SH060.zip.096",
+        "bytes": 16777216,
+        "sha256": "56ef9e1652a505d627e6d269cc14a0118284eea05739faa63e544fd4d12f0f3f"
+      },
+      {
+        "name": "BlueShift_SH060.zip.097",
+        "bytes": 16777216,
+        "sha256": "197751a384afa600cb62fa18e857bb2d73a358e03e485a7c643755f41b730f51"
+      },
+      {
+        "name": "BlueShift_SH060.zip.098",
+        "bytes": 16777216,
+        "sha256": "109762211343f7f59ed086a59d6410a4f7371e13986cb5d6b3d2d363c4a92a62"
+      },
+      {
+        "name": "BlueShift_SH060.zip.099",
+        "bytes": 16777216,
+        "sha256": "c9e30f7532d7e54d8b4f4d575eb8122c1b39b557453f3b7467940cd7e4e5dfc9"
+      },
+      {
+        "name": "BlueShift_SH060.zip.100",
+        "bytes": 16777216,
+        "sha256": "e0fe498813456970b8e502957c37c0792ca01023c21e3c098fe79c7e8f932e37"
+      },
+      {
+        "name": "BlueShift_SH060.zip.101",
+        "bytes": 16777216,
+        "sha256": "6ae70e522768076df2a263f4fefac3d3e79fc0aa97b56361dafde5838410d5dc"
+      },
+      {
+        "name": "BlueShift_SH060.zip.102",
+        "bytes": 16777216,
+        "sha256": "9a3098233e227bf79cc58634b196a941a2995bb3c570215d1e6253221caee396"
+      },
+      {
+        "name": "BlueShift_SH060.zip.103",
+        "bytes": 16777216,
+        "sha256": "d5a3899d6f2bc50f8ee237333026bf345a6efa3f25e0e11af9cc6da8c31204dd"
+      },
+      {
+        "name": "BlueShift_SH060.zip.104",
+        "bytes": 16777216,
+        "sha256": "124fa72b83bd4e13bfe27982dafca250f697039798e52c4e34470072556b3423"
+      },
+      {
+        "name": "BlueShift_SH060.zip.105",
+        "bytes": 16777216,
+        "sha256": "5aae51bddfb06c458960359a4ed5518788aa005f35457c85a7929318aeeea8a8"
+      },
+      {
+        "name": "BlueShift_SH060.zip.106",
+        "bytes": 16777216,
+        "sha256": "2964806b392b9aeccbba34c1ee54b5ef81c63611c07295009b12a00b0a0c2916"
+      },
+      {
+        "name": "BlueShift_SH060.zip.107",
+        "bytes": 16777216,
+        "sha256": "3622d73286cf98e19071318bf5c72efe8a9af173fa511dc794340e6b1f0cce2c"
+      },
+      {
+        "name": "BlueShift_SH060.zip.108",
+        "bytes": 15903440,
+        "sha256": "c3b205e44bba552253d3500ca2f92bc93639125bccaad0bc5e9891057a9f3f96"
+      }
+    ],
+    "sha256": "d433d39ab1cf5b42c4856122dfd4664c28292a5a281572621b14e9332877e72a",
+    "files": 240
+  }
+]

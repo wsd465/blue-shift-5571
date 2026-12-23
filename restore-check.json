@@ -1,0 +1,19 @@
+{
+  "project": "BB-0417",
+  "method": "Local restore from matching release parts",
+  "index": "782c8392b7c8d88cafaa357ddad02bdb49cbfddcb6513baa564018cfa434c662",
+  "script": "ad10b348cf933ed0ed260f483aa877e2c114e94b301b20def7b3728004e518d5",
+  "volumes": 7,
+  "parts": 678,
+  "project_files": 1517,
+  "verification": "SHA256 OK 1516 files + SHA256SUMS.txt / 6 shots / 1440 frames",
+  "volume_checks": [
+    "ZIP SHA256 OK BlueShift_Main.zip",
+    "ZIP SHA256 OK BlueShift_SH010.zip",
+    "ZIP SHA256 OK BlueShift_SH020.zip",
+    "ZIP SHA256 OK BlueShift_SH030.zip",
+    "ZIP SHA256 OK BlueShift_SH040.zip",
+    "ZIP SHA256 OK BlueShift_SH050.zip",
+    "ZIP SHA256 OK BlueShift_SH060.zip"
+  ]
+}

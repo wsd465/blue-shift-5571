@@ -1,0 +1,94 @@
+[
+  {
+    "edit": "BlueShift_60s.blend",
+    "shots": [
+      [
+        "SH010",
+        "SCENE",
+        1,
+        240
+      ],
+      [
+        "SH020",
+        "SCENE",
+        241,
+        480
+      ],
+      [
+        "SH030",
+        "SCENE",
+        481,
+        720
+      ],
+      [
+        "SH040",
+        "SCENE",
+        721,
+        960
+      ],
+      [
+        "SH050",
+        "SCENE",
+        961,
+        1200
+      ],
+      [
+        "SH060",
+        "SCENE",
+        1201,
+        1440
+      ]
+    ],
+    "audio": [
+      "BlueShift_score.wav",
+      "BlueShift_foley.wav"
+    ],
+    "missing": 0
+  },
+  {
+    "edit": "BlueShift_PNG_Master.blend",
+    "shots": [
+      [
+        "SH010",
+        "IMAGE",
+        1,
+        240
+      ],
+      [
+        "SH020",
+        "IMAGE",
+        241,
+        480
+      ],
+      [
+        "SH030",
+        "IMAGE",
+        481,
+        720
+      ],
+      [
+        "SH040",
+        "IMAGE",
+        721,
+        960
+      ],
+      [
+        "SH050",
+        "IMAGE",
+        961,
+        1200
+      ],
+      [
+        "SH060",
+        "IMAGE",
+        1201,
+        1440
+      ]
+    ],
+    "audio": [
+      "BlueShift_score.wav",
+      "BlueShift_foley.wav"
+    ],
+    "missing": 0
+  }
+]

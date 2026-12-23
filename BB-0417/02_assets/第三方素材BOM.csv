@@ -1,0 +1,7 @@
+﻿资源,来源与参与方,实际用途,交付形态,许可或证据,署名说明
+产品、结构、材质、骨架、镜头与灯光,本项目制作,六镜成片,可编辑 .blend,01_project 及合同附件_文件索引.csv,按订单约定
+音乐与音效,本项目波形合成，无录音采样,两条分轨及混音,PCM WAV,06_audio 及合同附件_文件索引.csv,按订单约定
+容量 2 TB,自行绘制字形路径,容量凹刻,曲线与铣槽,Capacity | 2 TB,无外部字库
+Blender 内置 Bfont,Blender 4.5.3 内置文字功能,PORTABLE SSD、接口及总线说明,已转曲线，不含字体文件,01_project 各镜 Legend 与 Rail 对象,不另行分发字库
+DejaVu Sans Mono,Blender 4.5.3 随附字体,联系表帧号和镜头标题,仅栅格化标注,Licenses/Blender-Fonts.md、Licenses/Bitstream-Vera.txt,原版权信息保留在随附许可说明中
+第三方内容资产,外购、网络下载或委托制作的模型、音频、图像、影片共 0 项,无,无,无外部素材授权凭证需要转交,无

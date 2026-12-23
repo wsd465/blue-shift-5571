@@ -1,0 +1,17 @@
+{
+  "frame": 120,
+  "before": -0.9062762260437012,
+  "after": -0.486276239156723,
+  "anisotropy": [
+    [
+      "Cobalt | brushed anodized alloy",
+      0.46000000834465027,
+      0.93
+    ]
+  ],
+  "stage_before": -0.09891025722026825,
+  "stage_after": -0.10000000149011612,
+  "rebaked": true,
+  "original_overwritten": false,
+  "denoiser": "OPTIX"
+}

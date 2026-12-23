@@ -1,0 +1,554 @@
+[
+  {
+    "shot": "SH010",
+    "parts": 103,
+    "baked": true,
+    "cache_range": [
+      -35,
+      240
+    ],
+    "relative_path": "//..\\04_render\\SH010\\",
+    "missing_dependencies": 0,
+    "version": "4.5.3 LTS",
+    "cam_keys": 3,
+    "control": "SSD | Lift and roll",
+    "frame_samples": [
+      {
+        "frame": 1,
+        "camera": [
+          4.300000190734863,
+          -7.099999904632568,
+          6.599999904632568
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.004594585299491888,
+        "roll_degrees": 0.0,
+        "sweep_x": -3.200000047683716
+      },
+      {
+        "frame": 60,
+        "camera": [
+          7.1833977699279785,
+          4.159182071685791,
+          7.192437171936035
+        ],
+        "orbit_degrees": 88.87029604594723,
+        "stage_z": 0.0017708301544189509,
+        "roll_degrees": 0.0,
+        "sweep_x": -1.6200836896896362
+      },
+      {
+        "frame": 120,
+        "camera": [
+          -4.206304550170898,
+          7.155907154083252,
+          7.800000190734863
+        ],
+        "orbit_degrees": 179.2468673699357,
+        "stage_z": 0.001089742779731756,
+        "roll_degrees": 0.0,
+        "sweep_x": -0.013389110565185547
+      },
+      {
+        "frame": 180,
+        "camera": [
+          -7.128107070922852,
+          -4.253244876861572,
+          7.200000286102295
+        ],
+        "orbit_degrees": 269.6234386939242,
+        "stage_z": 0.0007870331406593378,
+        "roll_degrees": 0.0,
+        "sweep_x": 1.5933053493499756
+      },
+      {
+        "frame": 193,
+        "camera": [
+          -5.2903852462768555,
+          -6.39623498916626,
+          7.008050918579102
+        ],
+        "orbit_degrees": 289.20501730846047,
+        "stage_z": 0.0007423520088195856,
+        "roll_degrees": 0.0,
+        "sweep_x": 1.941422700881958
+      },
+      {
+        "frame": 240,
+        "camera": [
+          4.300001621246338,
+          -7.099998950958252,
+          6.599999904632568
+        ],
+        "orbit_degrees": 360.00001001791264,
+        "stage_z": -1.4901161138336505e-09,
+        "roll_degrees": 0.0,
+        "sweep_x": 3.200000047683716
+      }
+    ],
+    "full_drive_box_margin": 0.08301616922331473,
+    "minimum_clearance": null,
+    "attachment_drift": 1.3328003749250113e-07,
+    "pulses": 0
+  },
+  {
+    "shot": "SH020",
+    "parts": 103,
+    "baked": true,
+    "cache_range": [
+      -35,
+      240
+    ],
+    "relative_path": "//..\\04_render\\SH020\\",
+    "missing_dependencies": 0,
+    "version": "4.5.3 LTS",
+    "cam_keys": 3,
+    "control": "SSD | Lift and roll",
+    "frame_samples": [
+      {
+        "frame": 1,
+        "camera": [
+          4.900000095367432,
+          -3.5,
+          2.2200000286102295
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.004594585299491888,
+        "roll_degrees": 0.0,
+        "sweep_x": 0.2199999988079071
+      },
+      {
+        "frame": 60,
+        "camera": [
+          4.606985092163086,
+          -3.7430198192596436,
+          1.98330557346344
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.0017708301544189509,
+        "roll_degrees": 0.0,
+        "sweep_x": 0.8075313568115234
+      },
+      {
+        "frame": 120,
+        "camera": [
+          3.4000000953674316,
+          -4.239999771118164,
+          1.559999942779541
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.001089742779731756,
+        "roll_degrees": 0.0,
+        "sweep_x": 1.405020833015442
+      },
+      {
+        "frame": 180,
+        "camera": [
+          1.269851565361023,
+          -4.654398441314697,
+          1.3193365335464478
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.0007870331406593378,
+        "roll_degrees": 0.0,
+        "sweep_x": 2.0025103092193604
+      },
+      {
+        "frame": 193,
+        "camera": [
+          0.8493477702140808,
+          -4.715645790100098,
+          1.2943271398544312
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.0007423520088195856,
+        "roll_degrees": 0.0,
+        "sweep_x": 2.1319663524627686
+      },
+      {
+        "frame": 240,
+        "camera": [
+          0.05000000074505806,
+          -4.820000171661377,
+          1.2599999904632568
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": -1.4901161138336505e-09,
+        "roll_degrees": 0.0,
+        "sweep_x": 2.5999999046325684
+      }
+    ],
+    "full_drive_box_margin": null,
+    "minimum_clearance": null,
+    "attachment_drift": 1.3328003749250113e-07,
+    "pulses": 0
+  },
+  {
+    "shot": "SH030",
+    "parts": 103,
+    "baked": true,
+    "cache_range": [
+      -35,
+      240
+    ],
+    "relative_path": "//..\\04_render\\SH030\\",
+    "missing_dependencies": 0,
+    "version": "4.5.3 LTS",
+    "cam_keys": 3,
+    "control": "SSD | Lift and roll",
+    "frame_samples": [
+      {
+        "frame": 1,
+        "camera": [
+          1.3600000143051147,
+          -2.930000066757202,
+          4.300000190734863
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.004594585299491888,
+        "roll_degrees": 0.0,
+        "sweep_x": -2.4000000953674316
+      },
+      {
+        "frame": 60,
+        "camera": [
+          0.8514429330825806,
+          -2.6985816955566406,
+          4.153219223022461
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.0017708301544189509,
+        "roll_degrees": 0.0,
+        "sweep_x": -1.659414291381836
+      },
+      {
+        "frame": 120,
+        "camera": [
+          -0.1899999976158142,
+          -2.180000066757202,
+          3.859999895095825
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.001089742779731756,
+        "roll_degrees": 0.0,
+        "sweep_x": -0.9062762260437012
+      },
+      {
+        "frame": 180,
+        "camera": [
+          -1.0610432624816895,
+          -1.6637816429138184,
+          3.628354549407959
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.0007870331406593378,
+        "roll_degrees": 0.0,
+        "sweep_x": -0.1531381607055664
+      },
+      {
+        "frame": 193,
+        "camera": [
+          -1.1900321245193481,
+          -1.5796040296554565,
+          3.5953261852264404
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.0007423520088195856,
+        "roll_degrees": 0.0,
+        "sweep_x": 0.01004171371459961
+      },
+      {
+        "frame": 240,
+        "camera": [
+          -1.409999966621399,
+          -1.4299999475479126,
+          3.5399999618530273
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": -1.4901161138336505e-09,
+        "roll_degrees": 0.0,
+        "sweep_x": 0.6000000238418579
+      }
+    ],
+    "full_drive_box_margin": null,
+    "minimum_clearance": null,
+    "attachment_drift": 1.3328003749250113e-07,
+    "pulses": 0
+  },
+  {
+    "shot": "SH040",
+    "parts": 103,
+    "baked": true,
+    "cache_range": [
+      -35,
+      240
+    ],
+    "relative_path": "//..\\04_render\\SH040\\",
+    "missing_dependencies": 0,
+    "version": "4.5.3 LTS",
+    "cam_keys": 3,
+    "control": "SSD | Lift and roll",
+    "frame_samples": [
+      {
+        "frame": 1,
+        "camera": [
+          -1.0199999809265137,
+          -3.799999952316284,
+          0.5799999833106995
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.004594585299491888,
+        "roll_degrees": 0.0,
+        "sweep_x": -2.0999999046325684
+      },
+      {
+        "frame": 60,
+        "camera": [
+          -0.7123215198516846,
+          -3.8098740577697754,
+          0.48619741201400757
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.0017708301544189509,
+        "roll_degrees": 0.0,
+        "sweep_x": -1.0384936332702637
+      },
+      {
+        "frame": 120,
+        "camera": [
+          -0.004999999888241291,
+          -3.819999933242798,
+          0.38999998569488525
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.001089742779731756,
+        "roll_degrees": 0.0,
+        "sweep_x": 0.04100441932678223
+      },
+      {
+        "frame": 180,
+        "camera": [
+          0.7292169332504272,
+          -3.799999952316284,
+          0.4699999690055847
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.0007870331406593378,
+        "roll_degrees": 0.0,
+        "sweep_x": 1.120502233505249
+      },
+      {
+        "frame": 193,
+        "camera": [
+          0.8513150215148926,
+          -3.7936017513275146,
+          0.49559319019317627
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.0007423520088195856,
+        "roll_degrees": 0.0,
+        "sweep_x": 1.354393482208252
+      },
+      {
+        "frame": 240,
+        "camera": [
+          1.0700000524520874,
+          -3.7799999713897705,
+          0.550000011920929
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": -1.4901161138336505e-09,
+        "roll_degrees": 0.0,
+        "sweep_x": 2.200000047683716
+      }
+    ],
+    "full_drive_box_margin": null,
+    "minimum_clearance": null,
+    "attachment_drift": 1.3328003749250113e-07,
+    "pulses": 2
+  },
+  {
+    "shot": "SH050",
+    "parts": 103,
+    "baked": true,
+    "cache_range": [
+      -35,
+      240
+    ],
+    "relative_path": "//..\\04_render\\SH050\\",
+    "missing_dependencies": 0,
+    "version": "4.5.3 LTS",
+    "cam_keys": 5,
+    "control": "SSD | Lift and roll",
+    "frame_samples": [
+      {
+        "frame": 1,
+        "camera": [
+          4.0,
+          -8.800000190734863,
+          3.1500000953674316
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.1,
+        "roll_degrees": 0.0,
+        "sweep_x": -3.200000047683716
+      },
+      {
+        "frame": 60,
+        "camera": [
+          2.9837558269500732,
+          -8.94444465637207,
+          4.395244598388672
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.1,
+        "roll_degrees": -30.363394219427413,
+        "sweep_x": -1.6200836896896362
+      },
+      {
+        "frame": 120,
+        "camera": [
+          0.25,
+          -8.25,
+          6.739999771118164
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.1,
+        "roll_degrees": -167.79779009445852,
+        "sweep_x": -0.013389110565185547
+      },
+      {
+        "frame": 180,
+        "camera": [
+          -2.670849084854126,
+          -8.467907905578613,
+          4.782959461212158
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.1,
+        "roll_degrees": -286.2692380786489,
+        "sweep_x": 1.5933053493499756
+      },
+      {
+        "frame": 193,
+        "camera": [
+          -3.190000057220459,
+          -8.539999961853027,
+          4.269999980926514
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.1,
+        "roll_degrees": -328.91049155763204,
+        "sweep_x": 1.941422700881958
+      },
+      {
+        "frame": 240,
+        "camera": [
+          -4.210000038146973,
+          -8.699999809265137,
+          3.5
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.1,
+        "roll_degrees": -360.00001001791264,
+        "sweep_x": 3.200000047683716
+      }
+    ],
+    "full_drive_box_margin": 0.13735152084338986,
+    "minimum_clearance": -1.9222497940618588e-07,
+    "attachment_drift": 4.0011768287711e-07,
+    "pulses": 0
+  },
+  {
+    "shot": "SH060",
+    "parts": 103,
+    "baked": true,
+    "cache_range": [
+      -35,
+      240
+    ],
+    "relative_path": "//..\\04_render\\SH060\\",
+    "missing_dependencies": 0,
+    "version": "4.5.3 LTS",
+    "cam_keys": 4,
+    "control": "SSD | Lift and roll",
+    "frame_samples": [
+      {
+        "frame": 1,
+        "camera": [
+          -3.359999895095825,
+          -5.179999828338623,
+          4.949999809265137
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.004594585299491888,
+        "roll_degrees": 0.0,
+        "sweep_x": -2.700000047683716
+      },
+      {
+        "frame": 60,
+        "camera": [
+          -2.4540979862213135,
+          -6.309938430786133,
+          6.221364498138428
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.0017708301544189509,
+        "roll_degrees": 0.0,
+        "sweep_x": -0.9945312738418579
+      },
+      {
+        "frame": 120,
+        "camera": [
+          0.5639954805374146,
+          -7.171624183654785,
+          6.741033554077148
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.001089742779731756,
+        "roll_degrees": 0.0,
+        "sweep_x": 0.7398438453674316
+      },
+      {
+        "frame": 180,
+        "camera": [
+          3.520515203475952,
+          -7.299274921417236,
+          6.702315330505371
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.0007870331406593378,
+        "roll_degrees": 0.0,
+        "sweep_x": 2.4742186069488525
+      },
+      {
+        "frame": 193,
+        "camera": [
+          3.6600000858306885,
+          -7.300000190734863,
+          6.699999809265137
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": 0.0007423520088195856,
+        "roll_degrees": 0.0,
+        "sweep_x": 2.8499999046325684
+      },
+      {
+        "frame": 240,
+        "camera": [
+          3.6600000858306885,
+          -7.300000190734863,
+          6.699999809265137
+        ],
+        "orbit_degrees": 0.0,
+        "stage_z": -1.4901161138336505e-09,
+        "roll_degrees": 0.0,
+        "sweep_x": 2.8499999046325684
+      }
+    ],
+    "full_drive_box_margin": 0.029215463577925427,
+    "minimum_clearance": null,
+    "attachment_drift": 1.3328003749250113e-07,
+    "pulses": 0
+  }
+]
